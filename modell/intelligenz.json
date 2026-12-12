@@ -1,0 +1,31 @@
+{
+  "id": "intelligenz",
+  "stand": "2026-12-12",
+  "begriff": "Intelligenz und die Wahl der Frage",
+  "deutung": {
+    "quellen": [
+      "2026-11-05",
+      "2026-11-12",
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "these": "Wenn jede freie Stunde zur Optimierungsaufgabe wird, kann mehr Denken weitere Alternativen erzeugen. Die Frage, was im Sommer den nächsten Schritt nahelegte, macht dagegen konkrete Bedingungen sichtbar.",
+    "grenze": "Auch die Suche nach der perfekten Frage kann einen Versuch aufschieben."
+  },
+  "verweise": {
+    "wahrnehmung": "Welche Beobachtung verändert die Frage?",
+    "spiel": "Wer hat die Aufgabe gestellt?",
+    "evolution": "Welche kleine Erfahrung könnte den Vergleich entscheiden?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
+    "2026-11-05": "blog/2026-11-05 Denken war nie alles.md",
+    "2026-11-12": "blog/2026-11-12 Die Kunst liegt vor der Loesung.md",
+    "2026-12-07": "blog/2026-12-07 Wenn der Raum keine Handlung anbietet.md",
+    "2026-12-08": "blog/2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Für Daniel ist es wichtiger zu erkennen, welche Frage sich gerade zu stellen lohnt, als besonders viel Lösungskraft zu haben."
+  }
+}

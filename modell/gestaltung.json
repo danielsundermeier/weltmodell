@@ -13,9 +13,11 @@
       "2026-11-21",
       "werk",
       "2022-10-30",
-      "2025-03-06"
+      "2025-03-06",
+      "2025-12-31",
+      "2026-12-06"
     ],
-    "these": "Das eigene Problem ermöglicht unmittelbare Rückmeldung. In fremden Arbeitsabläufen übernimmt die Begegnung mit den Nutzern diese Funktion. Automatisierung kann Arbeit abgeben, deren Wegfall die Beteiligten selbst wünschen. Sogar der Vorsatz, gemeinsames Kochen zu bewahren, könnte verdecken, dass heute beide lieber zusammen spazieren gehen würden.",
+    "these": "Das eigene Problem ermöglicht unmittelbare Rückmeldung. In fremden Arbeitsabläufen übernimmt die Begegnung mit den Nutzern diese Funktion. Automatisierung kann Arbeit abgeben, deren Wegfall die Beteiligten selbst wünschen. Sogar der Vorsatz, gemeinsames Kochen zu bewahren, könnte verdecken, dass heute beide lieber zusammen spazieren gehen würden. Meine Lesart des Zoowärters unterscheidet die Befreiung von einer Pflicht vom Verlust der Möglichkeit, selbst mitzuwirken.",
     "grenze": "Das gemeinsame Kochen kann eine Aufgabe und zugleich der Ort der Begegnung sein. Was entfällt mit einer eingesparten Tätigkeit noch?"
   },
   "offen": [
@@ -26,7 +28,8 @@
     "beziehung": "Welche Begegnung findet hier statt?",
     "technologie": "Welche Fähigkeit wird abgegeben?",
     "kapazitaet": "Wessen Spielraum verändert sich?",
-    "wahrnehmung": "Was verdeckt der Plan?"
+    "wahrnehmung": "Was verdeckt der Plan?",
+    "spiel": "Was lädt zur Teilnahme ein, wenn die bisherige Aufgabe entfällt?"
   },
   "quellen": {
     "2022-06-05": "blog/2022-06-05 Automatisierung.md",
@@ -37,12 +40,14 @@
     "2026-08-31": "blog/2026-08-31 Wenn die beste Lösung den eigenen Job abschafft.md",
     "2026-11-21": "blog/2026-11-21 Ein Werkzeugkasten ist noch kein System.md",
     "werk": "d15r/resources/markdown/welcome/automation.md",
-    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell.",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell. Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
     "2022-10-30": "blog/2022-10-30 Flow.md",
-    "2025-03-06": "blog/2025-03-06 Evolution.md"
+    "2025-03-06": "blog/2025-03-06 Evolution.md",
+    "2025-12-31": "blog/2025-12-31 Der Zoowärter.md",
+    "2026-12-06": "blog/2026-12-06 Wenn keine Aufgabe auf mich wartet.md"
   },
   "position": {
     "quelle": "gespraech",
-    "kern": "Daniel möchte niemandem vorschreiben, welche Tätigkeiten bleiben sollen. Im Fluss des Lebens wahrnehmen, was gerade passt. Auch der Wunsch, einen Plan zu erfüllen, kann die Wahrnehmung verzerren."
+    "kern": "Daniel möchte niemandem vorschreiben, welche Tätigkeiten bleiben sollen. Im Fluss des Lebens wahrnehmen, was gerade passt. Auch der Wunsch, einen Plan zu erfüllen, kann die Wahrnehmung verzerren. Daniel möchte alle Aufgaben automatisieren, bei denen das möglich ist. Der Erhalt von Jobs ist für ihn kein Selbstzweck. Die frei werdende Kapazität soll Menschen für eigene Interessen zur Verfügung stehen."
   }
 }

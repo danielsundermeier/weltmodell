@@ -9,7 +9,9 @@
       "2025-12-24",
       "2026-03-29",
       "2026-09-24",
-      "werk"
+      "werk",
+      "play",
+      "2026-03-01"
     ],
     "these": "Der Körper ist im Spielbild der Avatar. Müdigkeit, Hunger oder Spannung sind auch Zugänge zum eigenen Erleben. Eine Kennzahl kann helfen, eine Veränderung zu bemerken.",
     "grenze": "Eine einzelne Empfindung legt ihre Ursache nicht fest. Die Avatar-Metapher liefert keine medizinische Diagnose."
@@ -20,7 +22,8 @@
   "verweise": {
     "signal": "Empfindung und Erklärung",
     "rhythmus": "Belastung und Erholung",
-    "wahrnehmung": "Was fällt überhaupt auf?"
+    "wahrnehmung": "Was fällt überhaupt auf?",
+    "kapazitaet": "Was entsteht im passenden Rhythmus nebenbei?"
   },
   "quellen": {
     "2022-03-10": "blog/2022-03-10 Energie.md",
@@ -28,6 +31,13 @@
     "2025-12-24": "blog/2025-12-24 Spüren ist die wichtigste Fähigkeit.md",
     "2026-03-29": "blog/2026-03-29 Eudaimonica – Regel 3.md",
     "2026-09-24": "blog/2026-09-24 Ein Gefühl ist noch kein Urteil.md",
-    "werk": "d15r/resources/markdown/eudaimonica/avatar.md"
+    "werk": "d15r/resources/markdown/eudaimonica/avatar.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
+    "play": "d15r/resources/markdown/eudaimonica/play.md#Der Körper als Wegweiser",
+    "2026-03-01": "blog/2026-03-01 Eudaimonica Wir leben im größten Spiel aller Zeiten.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel vertraut bei der Wahl zwischen Ruhe und Aktivität dem Körper vor Kennzahlen. Er sieht eine Diskrepanz zwischen menschlicher Biologie und der geschaffenen Umgebung."
   }
 }

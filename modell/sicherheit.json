@@ -9,7 +9,8 @@
       "2025-12-28",
       "2026-01-02",
       "2026-10-18",
-      "2026-11-22"
+      "2026-11-22",
+      "worldbuilding"
     ],
     "these": "Im Bild der Alpenüberquerung kann der nächste Schritt sichtbar werden, weil Weg und nächste Hütte geklärt sind. Eine tragbare Rückkehr kann Erkundung ermöglichen.",
     "grenze": "Schutz kann in Abschottung kippen. Eine offenstehende Tür begründet keine Pflicht, sofort aufzubrechen."
@@ -21,7 +22,9 @@
     "vertrauen": "Mit welcher Unsicherheit kann ich leben?",
     "versorgung": "Was muss verlässlich zugänglich sein?",
     "freiheit": "Was kann ich wählen?",
-    "gleichgewicht": "Wie gelingt Rückkehr?"
+    "gleichgewicht": "Wie gelingt Rückkehr?",
+    "doppelte-aufwaertsspirale": "Wie können weitere Mitspieler die Bedingungen für alle verbessern?",
+    "spiel": "Wie wird aus Absicherung Teilnahme?"
   },
   "quellen": {
     "2022-02-03": "blog/2022-02-03 Finanzielle Unabhaengigkeit.md",
@@ -29,6 +32,12 @@
     "2025-12-28": "blog/2025-12-28 Sicherheit.md",
     "2026-01-02": "blog/2026-01-02 Die Respawn-Gesellschaft.md",
     "2026-10-18": "blog/2026-10-18 Die Tuer war der Sinn der Sicherheit.md",
-    "2026-11-22": "blog/2026-11-22 Ein sicherer Raum nimmt die Arbeit nicht ab.md"
+    "2026-11-22": "blog/2026-11-22 Ein sicherer Raum nimmt die Arbeit nicht ab.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
+    "worldbuilding": "d15r/resources/markdown/eudaimonica/worldbuilding.md#Grundversorgung"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel will die Lebensqualität nachhaltig anheben und das Sicherheitsnetz immer höher hängen. Mehr Menschen können mitspielen und ihre Erfahrungen einbringen. Davon profitieren wiederum alle."
   }
 }
