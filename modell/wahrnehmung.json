@@ -10,7 +10,11 @@
     "grenze": "Traurigkeit ist mit dem Gefühl vereinbar, mit sich im Reinen zu sein. Angenehmes Erleben allein sagt wenig darüber aus, ob mein Handeln zur Situation passt."
   },
   "deutung": {
-    "quellen": ["intuition", "gefuehl", "rhythmus"],
+    "quellen": [
+      "intuition",
+      "gefuehl",
+      "rhythmus"
+    ],
     "these": "Ein vertrauter Ablauf kann Aufmerksamkeit freigeben. Sobald die Erfüllung des Plans zum Maßstab wird, kann er dieselben Hinweise verdecken, die man mit seiner Hilfe erkennen wollte.",
     "pruefung": "Welche Beobachtung würde mich veranlassen, meinen bevorzugten nächsten Schritt zu ändern?",
     "grenze": "Ein Signal verdient Aufmerksamkeit. Seine Ursache und die angemessene Antwort können noch offen sein."
@@ -22,7 +26,10 @@
   "verweise": {
     "infrastruktur": "Welche Bedingungen helfen Menschen, eigene Bedürfnisse zu erkennen und ihnen nachzugehen?",
     "global-lokal": "Wie lässt sich die Passung fremder Lösungen erkennen?",
-    "signal": "Welche Unterscheidung hilft bei der Übertragung auf andere Ebenen?"
+    "signal": "Welche Unterscheidung hilft bei der Übertragung auf andere Ebenen?",
+    "arete": "Erkennen gehört zur Lücke.",
+    "realitaet": "Annahmen prüfen",
+    "koerper": "Signale spüren"
   },
   "quellen": {
     "gespraech": "Daniel, Gespräch zur Wahrnehmung und zur Lücke, Dezember 2026. Paraphrase der Korrekturen zu Müdigkeit und Traurigkeit.",

@@ -1,0 +1,32 @@
+{
+  "id": "macht",
+  "stand": "2026-12-12",
+  "begriff": "Macht und offene Ausgänge",
+  "deutung": {
+    "quellen": [
+      "2026-01-20",
+      "2026-09-30",
+      "2026-10-12",
+      "2026-10-28",
+      "2026-11-02"
+    ],
+    "these": "Wenn ein erfolgreiches Angebot immer mehr Aufgaben bündelt, wird sein Ersatz schwieriger. Lernfähige Einrichtungen brauchen Widerspruch, die Möglichkeit einer Abspaltung und einen Weg, ihre Aufgaben abzugeben.",
+    "grenze": "Auch dezentrale Angebote können dieselbe unersetzliche Grundlage voraussetzen. Die Anzahl der Anbieter täuscht dann über Abhängigkeit hinweg."
+  },
+  "offen": [
+    "Welche Fähigkeiten, Daten und Beziehungen bleiben beim Wechsel erhalten?"
+  ],
+  "verweise": {
+    "freiheit": "Kosten des Ausstiegs",
+    "buch-des-lebens": "Kontrolle der eigenen Daten",
+    "holon": "Wann ist eine Grenze sinnvoll?",
+    "gestaltung": "Wem gehört die Lösung?"
+  },
+  "quellen": {
+    "2026-01-20": "blog/2026-01-20 Feudalismus 2.md",
+    "2026-09-30": "blog/2026-09-30 Keine Einheit darf alternativlos werden.md",
+    "2026-10-12": "blog/2026-10-12 Macht braucht offene Ausgaenge.md",
+    "2026-10-28": "blog/2026-10-28 Ein Exit ins Gemeingut.md",
+    "2026-11-02": "blog/2026-11-02 Ein gutes System bewahrt seine Veraenderbarkeit.md"
+  }
+}

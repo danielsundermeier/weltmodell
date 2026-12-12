@@ -1,0 +1,34 @@
+{
+  "id": "versorgung",
+  "stand": "2026-12-12",
+  "begriff": "Versorgung und freiwilliger Beitrag",
+  "deutung": {
+    "quellen": [
+      "2022-06-18",
+      "2022-07-09",
+      "2025-12-22",
+      "2026-02-08",
+      "2026-02-22",
+      "2026-09-02"
+    ],
+    "these": "Die Idee einer Stiftung verbindet finanzielle Unabhängigkeit mit der Finanzierung unverplanter Zeit für andere. In späteren Entwürfen wird Versorgung zu einer möglichen Voraussetzung freiwilligen Beitragens.",
+    "grenze": "Dass unter sicheren Bedingungen alle notwendigen Arbeiten freiwillig übernommen werden, bleibt eine offene Annahme. Der Entwurf ist keine Wirtschaftlichkeitsrechnung."
+  },
+  "offen": [
+    "Welche ungeliebte Aufgabe bleibt liegen, wer bemerkt es und wer trägt sie?"
+  ],
+  "verweise": {
+    "eudaimonium": "Wie sieht Förderung im Kleinen aus?",
+    "sicherheit": "Was entfällt an Druck?",
+    "macht": "Wer verfügt über die Mittel?",
+    "natur": "Wie erneuern sich die Grundlagen?"
+  },
+  "quellen": {
+    "2022-06-18": "blog/2022-06-18 Selbstlosigkeit.md",
+    "2022-07-09": "blog/2022-07-09 Stipendien.md",
+    "2025-12-22": "blog/2025-12-22 Grundversorgung als Befreiung.md",
+    "2026-02-08": "blog/2026-02-08 Eudaimonium Housing First.md",
+    "2026-02-22": "blog/2026-02-22 Die Ökonomie des Eudaimoniums.md",
+    "2026-09-02": "blog/2026-09-02 Bevor der Baum Dividenden zahlt.md"
+  }
+}

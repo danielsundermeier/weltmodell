@@ -3,13 +3,21 @@
   "stand": "2026-12-12",
   "begriff": "Signal und Deutung",
   "deutung": {
-    "quellen": ["gefuehl", "preis"],
+    "quellen": [
+      "gefuehl",
+      "preis"
+    ],
     "these": "Ein Signal macht etwas bemerkbar. Die Erklärung dafür fügt bereits eine Annahme hinzu. Wer sich festlegt, sollte sagen können, woran sich eine andere Erklärung erkennen ließe.",
     "beispiel": "Ein leerer Bus zeigt, wer zu dieser Uhrzeit mitfährt. Wie viele Menschen zehn Minuten später mitfahren würden, bleibt unbekannt.",
     "grenze": "Ein Körpergefühl, ein Preis und eine Statistik entstehen auf verschiedene Weise. Ihre gemeinsame Mehrdeutigkeit begründet keine identische Funktionsweise."
   },
-  "offen": ["Welche Rückmeldung erreicht denjenigen, der die Entscheidung ändern kann?"],
-  "verweise": {"wahrnehmung": "Wie Ziele und Erwartungen die Deutung beeinflussen"},
+  "offen": [
+    "Welche Rückmeldung erreicht denjenigen, der die Entscheidung ändern kann?"
+  ],
+  "verweise": {
+    "wahrnehmung": "Wie Ziele und Erwartungen die Deutung beeinflussen",
+    "quest": "Wann wird aus einem Hinweis eine Aufgabe?"
+  },
   "quellen": {
     "gefuehl": "blog/2026-09-24 Ein Gefühl ist noch kein Urteil.md",
     "preis": "d15r/resources/markdown/eudaimonica/multiplayer.md#Finanzierung"

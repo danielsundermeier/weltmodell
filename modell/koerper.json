@@ -1,0 +1,33 @@
+{
+  "id": "koerper",
+  "stand": "2026-12-12",
+  "begriff": "Körper und Selbstwahrnehmung",
+  "deutung": {
+    "quellen": [
+      "2022-03-10",
+      "2023-06-28",
+      "2025-12-24",
+      "2026-03-29",
+      "2026-09-24",
+      "werk"
+    ],
+    "these": "Der Körper ist im Spielbild der Avatar. Müdigkeit, Hunger oder Spannung sind auch Zugänge zum eigenen Erleben. Eine Kennzahl kann helfen, eine Veränderung zu bemerken.",
+    "grenze": "Eine einzelne Empfindung legt ihre Ursache nicht fest. Die Avatar-Metapher liefert keine medizinische Diagnose."
+  },
+  "offen": [
+    "Wo verbessert eine Messung das eigene Gespür, wo überstimmt sie es?"
+  ],
+  "verweise": {
+    "signal": "Empfindung und Erklärung",
+    "rhythmus": "Belastung und Erholung",
+    "wahrnehmung": "Was fällt überhaupt auf?"
+  },
+  "quellen": {
+    "2022-03-10": "blog/2022-03-10 Energie.md",
+    "2023-06-28": "blog/2023-06-28 Gefühle.md",
+    "2025-12-24": "blog/2025-12-24 Spüren ist die wichtigste Fähigkeit.md",
+    "2026-03-29": "blog/2026-03-29 Eudaimonica – Regel 3.md",
+    "2026-09-24": "blog/2026-09-24 Ein Gefühl ist noch kein Urteil.md",
+    "werk": "d15r/resources/markdown/eudaimonica/avatar.md"
+  }
+}

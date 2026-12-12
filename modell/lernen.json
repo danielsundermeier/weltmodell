@@ -1,0 +1,34 @@
+{
+  "id": "lernen",
+  "stand": "2026-12-12",
+  "begriff": "Lernen im Gespräch",
+  "deutung": {
+    "quellen": [
+      "2022-07-08",
+      "2022-12-14",
+      "2023-02-12",
+      "2025-03-27",
+      "2026-01-26",
+      "2026-11-05"
+    ],
+    "these": "Beim Erklären werden Lücken im eigenen Verständnis hörbar. Ein Gegenüber kann nachfragen oder widersprechen. Der Wechsel zwischen Lernen, gemeinsamem Prüfen und Weitergeben eröffnet verschiedene Blickwinkel.",
+    "grenze": "Eine flüssige Erklärung oder ein zustimmender Gesprächspartner kann eine falsche Annahme stabilisieren."
+  },
+  "offen": [
+    "Wann hat eine Rückfrage die Ausgangsfrage verändert?"
+  ],
+  "verweise": {
+    "realitaet": "Wo lässt sich die Erklärung prüfen?",
+    "buch-des-lebens": "Welche Spur bleibt?",
+    "vertrauen": "Wann kann Unfertiges ausgesprochen werden?",
+    "creator": "Welche Rolle spielt eine zweite Stimme?"
+  },
+  "quellen": {
+    "2022-07-08": "blog/2022-07-08 Kommunikation.md",
+    "2022-12-14": "blog/2022-12-14 Gesprächspartner.md",
+    "2023-02-12": "blog/2023-02-12 Diskussionen.md",
+    "2025-03-27": "blog/2025-03-27 Blinder Fleck.md",
+    "2026-01-26": "blog/2026-01-26 Sprache des Universums.md",
+    "2026-11-05": "blog/2026-11-05 Denken war nie alles.md"
+  }
+}

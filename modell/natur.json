@@ -1,0 +1,33 @@
+{
+  "id": "natur",
+  "stand": "2026-12-12",
+  "begriff": "Kreisläufe und lebendige Grundlagen",
+  "deutung": {
+    "quellen": [
+      "2022-05-28",
+      "2022-10-04",
+      "2025-03-06",
+      "2026-09-08",
+      "2026-09-18",
+      "2026-10-26"
+    ],
+    "these": "Der Waldgarten beginnt mit einer konkreten Beobachtung. Was nach der Ernte übrig bleibt, kann als Mulch den Boden mitgestalten. Der Kirschbaum lenkt den Blick auf die Beziehung zwischen Gedeihen und Umgebung.",
+    "grenze": "Ein Gartenbild ist eine Frage an eine Organisation. Es beweist weder, dass jedes Wachstum nützt, noch dass Menschen ständig etwas hervorbringen müssen."
+  },
+  "offen": [
+    "Was bleibt nach dem Zyklus zurück und wer braucht es tatsächlich?"
+  ],
+  "verweise": {
+    "doppelte-aufwaertsspirale": "Wie kommt die Wirkung zurück?",
+    "evolution": "Wie verändern sich Ausgangsbedingungen?",
+    "schoenheit": "Woran fällt das Zusammenspiel auf?"
+  },
+  "quellen": {
+    "2022-05-28": "blog/2022-05-28 Waldgarten.md",
+    "2022-10-04": "blog/2022-10-04 Aufwärtsspirale.md",
+    "2025-03-06": "blog/2025-03-06 Evolution.md",
+    "2026-09-08": "blog/2026-09-08 Baum statt Fundament.md",
+    "2026-09-18": "blog/2026-09-18 Der Baum kennt seine Größe.md",
+    "2026-10-26": "blog/2026-10-26 Kapazitaet entsteht zwischen den Teilen.md"
+  }
+}

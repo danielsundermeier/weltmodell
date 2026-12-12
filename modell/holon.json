@@ -1,0 +1,38 @@
+{
+  "id": "holon",
+  "stand": "2026-12-12",
+  "begriff": "Teil und Ganzes",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Einzelne Holons können sich zu einem Ganzen zusammenschließen, das auf einer weiteren Ebene agiert. Das Ganze soll gute Bedingungen für seine Teile schaffen."
+  },
+  "deutung": {
+    "quellen": [
+      "2025-09-07",
+      "2026-04-19",
+      "2026-09-18",
+      "2026-10-26",
+      "2026-12-11",
+      "gespraech"
+    ],
+    "these": "Beim Kiosk macht eine Änderung sichtbar, wo eine Entscheidung mehrfach getroffen wird. Bei einer Gruppe kann eine gemeinsame Fähigkeit entstehen, obwohl einzelne Mitglieder verschiedene Ziele verfolgen.",
+    "grenze": "Die Schnittstelle eines Programms ist definiert. Ein Mensch kann der Rolle widersprechen, die ihm die Gruppe zuschreibt."
+  },
+  "offen": [
+    "Woran erkennen die Teile, dass eine neue Grenze ihnen besser dienen würde?"
+  ],
+  "verweise": {
+    "doppelte-aufwaertsspirale": "Beide Richtungen prüfen",
+    "fraktal": "Welche Beziehung kehrt wieder?",
+    "passung": "Was entsteht im Zusammenspiel?",
+    "macht": "Wer darf die Grenze verändern?"
+  },
+  "quellen": {
+    "2025-09-07": "blog/2025-09-07 Evolutionärer Sinn.md",
+    "2026-04-19": "blog/2026-04-19 Eudaimonica – Regel 6.md",
+    "2026-09-18": "blog/2026-09-18 Der Baum kennt seine Größe.md",
+    "2026-10-26": "blog/2026-10-26 Kapazitaet entsteht zwischen den Teilen.md",
+    "2026-12-11": "blog/2026-12-11 Wenn der Code die Architektur noch nicht kennt.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

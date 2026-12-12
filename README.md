@@ -55,3 +55,33 @@ neu gelesen werden sollten. Git erhält ältere Stände. Hinweise zur Pflege
 stehen in [AGENTS.md](AGENTS.md).
 
 [Werkübersicht und Themen über alle drei Kategorien](eudaimonica/werke.md)
+
+## Lesepfade durch das Weltmodell
+
+[Eudaimonia](modell/eudaimonia.json) ist der Einstieg zur Leitfrage.
+Die [neun Lesepfade](eudaimonica/lesepfade.json) sind Arbeitshypothesen für
+bestehende Werke. Auch eine noch fast leere Datei wie Let's Play hat einen
+möglichen Denkweg. Die Zuordnung sagt nichts über den Fertigstellungsgrad.
+
+- `python3 kontext.py --werk meta` lädt die Bausteine für das gesamte Werk.
+- `python3 kontext.py --buch play` bleibt auf die konkrete Busprobe beschränkt.
+- `python3 kontext.py passung` zeigt auch die zugehörigen Lesepfade.
+
+## Drei Spannungen, die offenbleiben
+
+1. **Was muss sich lohnen?** Der Kirschbaum von 2022 lädt dazu ein, sogar
+   Reste als Nahrung zu sehen. Die freie Energie von 2026 darf ungenutzt
+   bleiben. Wann kippt die Freude an Kreisläufen in eine Pflicht zur
+   Verwertung? [Natur](modell/natur.json) · [Kapazität](modell/kapazitaet.json)
+2. **Was kann wegfallen?** Automatisierung kann Zeit für Begegnungen
+   freigeben. Manchmal ist das gemeinsame Erledigen selbst die Begegnung.
+   [Gestaltung](modell/gestaltung.json) · [Beziehung](modell/beziehung.json)
+3. **Wer kann gehen?** Die Gruppe kann ohne ihren Gründer auskommen und
+   Mitglieder trotzdem abhängig machen. Was kostet es die Einzelnen, einen
+   anderen Weg zu wählen? [Infrastruktur](modell/infrastruktur.json) ·
+   [Macht](modell/macht.json)
+
+Die Bausteine mit `deutung` halten Lesarten der Texte fest. Nur vorhandene
+`position`-Felder geben ausdrückliche Aussagen aus dem Gespräch wieder.
+Die Auswahl eines Textes als Quelle bestätigt weder eine Biografie noch
+eine wissenschaftliche Behauptung.

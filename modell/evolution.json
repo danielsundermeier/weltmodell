@@ -1,0 +1,42 @@
+{
+  "id": "evolution",
+  "stand": "2026-12-12",
+  "begriff": "Evolution durch kleine Versuche",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Bei unvollständiger Sicht helfen kleine günstige Experimente. Ein Schritt kann Möglichkeiten eröffnen, die sich vorher nicht planen ließen."
+  },
+  "deutung": {
+    "quellen": [
+      "2023-10-04",
+      "2025-03-06",
+      "2026-01-13",
+      "2026-04-26",
+      "2026-05-03",
+      "2026-11-19",
+      "2026-12-10",
+      "gespraech"
+    ],
+    "these": "Ein Versuch verändert zugleich den Wissensstand und die Bedingungen für den nächsten Versuch. Eine Einsicht zeigt sich im veränderten Umgang mit einer wiederkehrenden Situation.",
+    "grenze": "Eine entstandene Lösung kann sich halten, obwohl sie Menschen schadet. Ihre Beständigkeit allein ist kein Maß für das gute Leben."
+  },
+  "offen": [
+    "Welche Beobachtung würde uns veranlassen, eine liebgewonnene Lösung aufzugeben?"
+  ],
+  "verweise": {
+    "kapazitaet": "Was erbt der nächste Zyklus?",
+    "realitaet": "Welche Annahme wird geprüft?",
+    "global-lokal": "Was ist übertragbar?",
+    "spiel": "Welche neue Möglichkeit entsteht?"
+  },
+  "quellen": {
+    "2023-10-04": "blog/2023-10-04 Nichtwissen.md",
+    "2025-03-06": "blog/2025-03-06 Evolution.md",
+    "2026-01-13": "blog/2026-01-13 Lernen statt entscheiden.md",
+    "2026-04-26": "blog/2026-04-26 Eudaimonica – Regel 7.md",
+    "2026-05-03": "blog/2026-05-03 Eudaimonica – Regel 8.md",
+    "2026-11-19": "blog/2026-11-19 Denken braucht neue Daten.md",
+    "2026-12-10": "blog/2026-12-10 Einsicht verändert noch keine Gewichte.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

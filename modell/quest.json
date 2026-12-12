@@ -1,0 +1,31 @@
+{
+  "id": "quest",
+  "stand": "2026-12-12",
+  "begriff": "Quest und Widerstand",
+  "deutung": {
+    "quellen": [
+      "2023-12-02",
+      "2024-05-12",
+      "2026-03-15",
+      "2026-08-18",
+      "2026-11-01"
+    ],
+    "these": "Der Impuls auszuweichen kann auf etwas Wichtiges hinweisen. Der frühere Vorsatz, gerade das Gemiedene zu tun, bekommt mit der Erfahrung von Überforderung eine Grenze.",
+    "grenze": "Wiederholung allein belegt keine innere Blockade. Auch ein unpassender Auftrag, Trauer oder Erschöpfung können Aufmerksamkeit verlangen."
+  },
+  "offen": [
+    "Welche Erklärung würde einen anderen ersten Schritt nahelegen?"
+  ],
+  "verweise": {
+    "signal": "Was meldet sich?",
+    "sicherheit": "Welche Annäherung ist tragbar?",
+    "evolution": "Wie kann ich meine Vermutung prüfen?"
+  },
+  "quellen": {
+    "2023-12-02": "blog/2023-12-02 Endloser Kreislauf.md",
+    "2024-05-12": "blog/2024-05-12 Übernommen.md",
+    "2026-03-15": "blog/2026-03-15 Eudaimonica – Regel 1.md",
+    "2026-08-18": "blog/2026-08-18 Der Schatz hinter dem Drachen.md",
+    "2026-11-01": "blog/2026-11-01 Nicht jede Wiederholung ist Schattenarbeit.md"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "technologie",
+  "stand": "2026-12-12",
+  "begriff": "Technik und menschliche Reife",
+  "deutung": {
+    "quellen": [
+      "2025-12-31",
+      "2026-01-25",
+      "2026-07-27",
+      "2026-11-04",
+      "2026-11-05"
+    ],
+    "these": "Ein Werkzeug kann mögliche Folgen sichtbar machen. Ob die Betroffenen seine Vorschläge verstehen, korrigieren und ablehnen können, entscheidet mit darüber, wie es ihr Leben verändert.",
+    "grenze": "Eine stimmige Antwort kann eine falsche Annahme verdecken. Eine Simulation enthält nur die berücksichtigten Bedingungen."
+  },
+  "offen": [
+    "Welche Begegnung mit der Wirklichkeit fehlt dem Werkzeug?"
+  ],
+  "verweise": {
+    "creator": "Erinnerung an eigene Gedanken",
+    "rechenzentrum": "Gemeinsam verfügbare Technik",
+    "macht": "Wer darf eine Entscheidung zurücknehmen?"
+  },
+  "quellen": {
+    "2025-12-31": "blog/2025-12-31 Der Zoowärter.md",
+    "2026-01-25": "blog/2026-01-25 Technologie im Gleichgewicht.md",
+    "2026-07-27": "blog/2026-07-27 Was ELIZA nicht lernen konnte.md",
+    "2026-11-04": "blog/2026-11-04 Intelligenz ist noch keine Reife.md",
+    "2026-11-05": "blog/2026-11-05 Denken war nie alles.md"
+  }
+}

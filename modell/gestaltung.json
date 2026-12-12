@@ -1,0 +1,38 @@
+{
+  "id": "gestaltung",
+  "stand": "2026-12-12",
+  "begriff": "Werkzeuge und Automatisierung",
+  "deutung": {
+    "quellen": [
+      "2022-06-05",
+      "2022-08-16",
+      "2022-10-29",
+      "2025-02-20",
+      "2026-08-05",
+      "2026-08-31",
+      "2026-11-21",
+      "werk"
+    ],
+    "these": "Das eigene Problem ermöglicht unmittelbare Rückmeldung. In fremden Arbeitsabläufen übernimmt die Begegnung mit den Nutzern diese Funktion. Automatisierung kann Arbeit abgeben, deren Wegfall die Beteiligten selbst wünschen.",
+    "grenze": "Das gemeinsame Kochen kann eine Aufgabe und zugleich der Ort der Begegnung sein. Was entfällt mit einer eingesparten Tätigkeit noch?"
+  },
+  "offen": [
+    "Welchen Teil des Vorgangs würden die Beteiligten auch dann behalten, wenn er vollständig automatisierbar wäre?"
+  ],
+  "verweise": {
+    "infrastruktur": "Was bleibt, wenn der Architekt weiterzieht?",
+    "beziehung": "Welche Begegnung findet hier statt?",
+    "technologie": "Welche Fähigkeit wird abgegeben?",
+    "kapazitaet": "Wessen Spielraum verändert sich?"
+  },
+  "quellen": {
+    "2022-06-05": "blog/2022-06-05 Automatisierung.md",
+    "2022-08-16": "blog/2022-08-16 Probleme der Welt.md",
+    "2022-10-29": "blog/2022-10-29 Erster Kunde.md",
+    "2025-02-20": "blog/2025-02-20 Zusammenführen.md",
+    "2026-08-05": "blog/2026-08-05 Der wandernde Eudaimonia-Architekt.md",
+    "2026-08-31": "blog/2026-08-31 Wenn die beste Lösung den eigenen Job abschafft.md",
+    "2026-11-21": "blog/2026-11-21 Ein Werkzeugkasten ist noch kein System.md",
+    "werk": "d15r/resources/markdown/welcome/automation.md"
+  }
+}

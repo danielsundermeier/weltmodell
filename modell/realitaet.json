@@ -1,0 +1,33 @@
+{
+  "id": "realitaet",
+  "stand": "2026-12-12",
+  "begriff": "Wirklichkeit und Weltmodell",
+  "deutung": {
+    "quellen": [
+      "2022-07-07",
+      "2024-02-07",
+      "2025-08-17",
+      "2026-08-19",
+      "2026-08-21",
+      "werk"
+    ],
+    "these": "Eine unerwartete Antwort der Wirklichkeit ist ein Anlass, Annahmen und Beobachtungsweise zu prüfen. Das Modell dient der Orientierung und bleibt korrigierbar.",
+    "grenze": "Ein überraschendes Ergebnis verrät noch nicht, welche Annahme falsch war. Auch das Messverfahren kann täuschen."
+  },
+  "offen": [
+    "Welche zwei Erklärungen machen für den nächsten Versuch verschiedene Vorhersagen?"
+  ],
+  "verweise": {
+    "wahrnehmung": "Was wird durch Erwartungen gefiltert?",
+    "signal": "Was wurde beobachtet?",
+    "lernen": "Wann ändert sich die Karte?"
+  },
+  "quellen": {
+    "2022-07-07": "blog/2022-07-07 Realität.md",
+    "2024-02-07": "blog/2024-02-07 Realität.md",
+    "2025-08-17": "blog/2025-08-17 Verzerrung.md",
+    "2026-08-19": "blog/2026-08-19 Die Welt durch unsere Annahmen.md",
+    "2026-08-21": "blog/2026-08-21 Das Regelbuch des Lebens.md",
+    "werk": "d15r/resources/markdown/eudaimonica/universe.md"
+  }
+}

@@ -9,7 +9,8 @@
   "deutung": {
     "quellen": [
       "loesung",
-      "baum"
+      "baum",
+      "2022-10-04"
     ],
     "these": "Beide Richtungen an einer konkreten Veränderung zeigen. Was ermöglichen die Teile gemeinsam, und was wird dadurch für die Teile möglich?",
     "grenze": "Wenn Kontrolle und Umgehung sich gegenseitig verstärken, lernen beide Seiten. Die wachsende Bindung an den Konflikt kann ihren Spielraum dennoch verkleinern."
@@ -17,11 +18,14 @@
   "verweise": {
     "fraktal": "Auf welchen Ebenen kehrt diese Beziehung wieder?",
     "passung": "Wie tragen sich die Beteiligten?",
-    "infrastruktur": "Was kann das Ganze bereitstellen?"
+    "infrastruktur": "Was kann das Ganze bereitstellen?",
+    "natur": "Die frühe Beobachtung am Kirschbaum",
+    "holon": "Welche Ebenen wirken aufeinander?"
   },
   "quellen": {
     "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons.",
     "loesung": "blog/2026-08-31 Wenn die beste Lösung den eigenen Job abschafft.md",
-    "baum": "blog/2026-09-18 Der Baum kennt seine Größe.md"
+    "baum": "blog/2026-09-18 Der Baum kennt seine Größe.md",
+    "2022-10-04": "blog/2022-10-04 Aufwärtsspirale.md"
   }
 }

@@ -1,0 +1,39 @@
+{
+  "id": "ausrichtung",
+  "stand": "2026-12-12",
+  "begriff": "Ziele und die Wahl der Tätigkeit",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Im hypothetischen Basketballbeispiel zählt die Entdeckung, dass man etwas anderes spielen möchte. Erfolg umfasst, die passende Tätigkeit zu finden und darin voranzukommen."
+  },
+  "deutung": {
+    "quellen": [
+      "2022-02-07",
+      "2022-06-10",
+      "2024-11-19",
+      "2025-07-20",
+      "2026-08-14",
+      "2026-12-08",
+      "gespraech"
+    ],
+    "these": "Ein Ziel kann zuerst Orientierung geben und später die Wahrnehmung verengen. Die Bewunderung für Kobe lässt sich auch als Interesse an der Beziehung eines Menschen zu seiner Tätigkeit lesen.",
+    "grenze": "Kurzfristige Begeisterung und langfristige Passung können auseinanderfallen. Auch eine passende Tätigkeit kann schwer sein."
+  },
+  "offen": [
+    "Was bliebe von der Tätigkeit interessant, wenn niemand ihr Ergebnis sähe?"
+  ],
+  "verweise": {
+    "arete": "Was verlangt dieser Moment?",
+    "evolution": "Wie lässt sich die Richtung prüfen?",
+    "selbstwert": "Welche Rolle spielt Anerkennung?"
+  },
+  "quellen": {
+    "2022-02-07": "blog/2022-02-07 Erfolg als Nebenprodukt.md",
+    "2022-06-10": "blog/2022-06-10 Ziele und Systeme.md",
+    "2024-11-19": "blog/2024-11-19 Bestimmung.md",
+    "2025-07-20": "blog/2025-07-20 Der General.md",
+    "2026-08-14": "blog/2026-08-14 Was ich an Kobe Bryant wirklich bewundert habe.md",
+    "2026-12-08": "blog/2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

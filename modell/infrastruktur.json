@@ -9,7 +9,14 @@
     "erfolg": "Der Eudaimonia-Architekt ist dann erfolgreich, wenn er nicht mehr gebraucht wird."
   },
   "deutung": {
-    "quellen": ["boden", "puzzle", "wandern", "spiegel", "wege", "evolution"],
+    "quellen": [
+      "boden",
+      "puzzle",
+      "wandern",
+      "spiegel",
+      "wege",
+      "evolution"
+    ],
     "these": "Der Eudaimonia-Architekt lebt eine Weile mit den Menschen, deren Alltag er verbessern will. Er beobachtet, was ihnen im Weg steht, und erprobt mit ihnen eine Veränderung. Was sich bewährt, soll auch dann noch helfen, wenn er weiterzieht.",
     "beispiel": "Ein kurzer Weg zur Arbeit kann gleichzeitig Bewegung, Begegnung und Zeit zum Nachdenken ermöglichen. Die Menschen entscheiden selbst, wie sie ihn nutzen.",
     "pruefung": "Was können die Beteiligten jetzt auch an einem schlechten Tag selbst tun, das vorher von zusätzlicher Kraft oder meiner Anwesenheit abhing?",
@@ -23,7 +30,9 @@
     "wahrnehmung": "Welches Hindernis erleben die Menschen selbst?",
     "buch-des-lebens": "Wie bleibt Erfahrung für den nächsten Versuch nutzbar?",
     "global-lokal": "Welche Bedingungen muss der nächste Ort selbst prüfen?",
-    "rechenzentrum": "Wann trägt eine gemeinsame Einrichtung zur lokalen Handlungsfähigkeit bei?"
+    "rechenzentrum": "Wann trägt eine gemeinsame Einrichtung zur lokalen Handlungsfähigkeit bei?",
+    "eudaimonium": "Vom Ort zum Versuch",
+    "gestaltung": "Wann macht sich eine Lösung entbehrlich?"
   },
   "quellen": {
     "gespraech": "Daniel, Gespräch zur Leitfrage und eigenen Rolle am 12. Dezember 2026.",

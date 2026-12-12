@@ -47,28 +47,41 @@ def check(files, books, local):
             source(f"d15r/resources/markdown/eudaimonica/{book}.md#" + app["kapitel"])
 
 
+def check_paths(files, paths, local):
+    for book, path in paths.items():
+        ids = set(path["modell"])
+        require(ids and ids <= files.keys(), f"{book}: {ids - files.keys()}")
+        if local:
+            source("d15r/resources/markdown/eudaimonica/" + path["datei"])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     files = {p.stem: p for p in (ROOT / "modell").glob("*.json")}
     books = read(BOOKS / "zuordnung.json")
+    paths = read(BOOKS / "lesepfade.json")
     parser.add_argument("id", nargs="?", choices=sorted(files))
     group = parser.add_mutually_exclusive_group()
+    group.add_argument("--werk", choices=sorted(paths), help="Lesepfad für ein Gesamtwerk")
     group.add_argument("--buch", choices=sorted(books))
     group.add_argument("--check", action="store_true")
     group.add_argument("--quellen", action="store_true", help="Auch Nachbar-Repositories prüfen")
     args = parser.parse_args()
     if args.check or args.quellen:
         check(files, books, args.quellen)
-        print(f"OK: {len(files)} Bausteine, {len(books)} Buchproben")
+        check_paths(files, paths, args.quellen)
+        print(f"OK: {len(paths)} Lesepfade, {len(files)} Bausteine, {len(books)} Buchproben")
         return
-    if args.buch:
-        app = books[args.buch]
+    if args.buch or args.werk:
+        key = args.werk or args.buch
+        app = paths[key] if args.werk else books[key]
         if args.id and args.id not in app["modell"]:
             parser.error("Kein Bezug zum gewählten Buch")
-        result = dict(buch=args.buch, anwendung=app,
+        result = dict(buch=key, anwendung=app,
                       bausteine=[read(files[k]) for k in app["modell"] if not args.id or k == args.id])
     elif args.id:
         result = read(files[args.id])
+        result["lesepfade"] = [b for b, a in paths.items() if args.id in a["modell"]]
         result["verwendet_in"] = [b for b, a in books.items() if args.id in a["modell"]]
     else:
         result = sorted(files)

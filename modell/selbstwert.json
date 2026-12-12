@@ -1,0 +1,33 @@
+{
+  "id": "selbstwert",
+  "stand": "2026-12-12",
+  "begriff": "Selbstwert und Nützlichkeit",
+  "deutung": {
+    "quellen": [
+      "2022-02-20",
+      "2022-02-21",
+      "2023-08-13",
+      "2024-05-13",
+      "2025-01-17",
+      "2026-12-02"
+    ],
+    "these": "Mehr leisten zu wollen kann Freude an einer Aufgabe ausdrücken. Dieselbe Bewegung kann dem Versuch dienen, Zugehörigkeit abzusichern. Eine erledigte Aufgabe gibt dann nur kurz Ruhe.",
+    "grenze": "Diese Lesart ist eine Möglichkeit. Sie erlaubt keine Diagnose aus Ehrgeiz oder Hilfsbereitschaft."
+  },
+  "offen": [
+    "Was geschieht mit der Beziehung, wenn das Problem gelöst ist?"
+  ],
+  "verweise": {
+    "beziehung": "Freiwillige Nähe",
+    "ausrichtung": "Wie beeinflusst Anerkennung die Zielwahl?",
+    "freiheit": "Kann die Aufgabe enden?"
+  },
+  "quellen": {
+    "2022-02-20": "blog/2022-02-20 Nicht gut genug.md",
+    "2022-02-21": "blog/2022-02-21 Erfolgsdruck.md",
+    "2023-08-13": "blog/2023-08-13 Bestätigung.md",
+    "2024-05-13": "blog/2024-05-13 Selbstwert.md",
+    "2025-01-17": "blog/2025-01-17 Nie Genug.md",
+    "2026-12-02": "blog/2026-12-02 Wenn Nützlichkeit Nähe ersetzen soll.md"
+  }
+}

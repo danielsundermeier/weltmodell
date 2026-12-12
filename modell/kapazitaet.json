@@ -15,11 +15,13 @@
       "baum",
       "erbe",
       "umgebung",
-      "freiheit"
+      "freiheit",
+      "winter",
+      "aenderung"
     ],
     "these": "Potenzial beschreibt, was unter günstigen Bedingungen möglich wäre. Kapazität zeigt sich auch darin, dass Nähe, Ruhe, Spiel oder Trauer Platz haben. Eine Begegnung hat eigenen Wert, selbst wenn aus ihr nie etwas Weiteres entsteht.",
     "pruefung": "Was ist für die Beteiligten und zwischen ihnen möglich geworden? Was hat dabei anderswo weniger Platz?",
-    "grenze": "Das Mehr über Zyklen hinweg lässt sich nicht auf eine gemeinsame Leistungsskala bringen. Eine freie Möglichkeit muss sich durch keine spätere Wirkung rechtfertigen."
+    "grenze": "Das Mehr über Zyklen hinweg lässt sich nicht auf eine gemeinsame Leistungsskala bringen. Eine freie Möglichkeit muss sich durch keine spätere Wirkung rechtfertigen. Was bereits besteht, bindet selbst Zeit und Aufmerksamkeit. Zum Spielraum gehört, bestehende Formen verändern oder aufgeben zu können."
   },
   "offen": [
     "Wessen Kapazität wächst, wenn eine Erleichterung für eine Person bei einer anderen dauerhaft Arbeit bindet?"
@@ -29,7 +31,9 @@
     "infrastruktur": "Was bleibt verfügbar, wenn der Architekt weiterzieht?",
     "global-lokal": "Welche Erfahrung erleichtert anderen den nächsten Versuch?",
     "passung": "Was wird durch die Beziehung möglich?",
-    "doppelte-aufwaertsspirale": "Wie entwickeln sich Teile und Ganzes wechselseitig?"
+    "doppelte-aufwaertsspirale": "Wie entwickeln sich Teile und Ganzes wechselseitig?",
+    "eudaimonia": "Welche Form des guten Lebens wird zugänglich?",
+    "rhythmus": "Was trägt den nächsten Übergang?"
   },
   "quellen": {
     "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons. Einschließlich des vorangegangenen Gesprächs über Zyklen.",
@@ -39,6 +43,8 @@
     "baum": "blog/2026-09-08 Baum statt Fundament.md",
     "erbe": "blog/2026-10-07 Was der naechste Zyklus erbt.md",
     "umgebung": "blog/2026-10-14 Eine gute Umgebung macht sich entbehrlich.md",
-    "freiheit": "blog/2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md"
+    "freiheit": "blog/2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md",
+    "winter": "blog/2026-10-11 Der Winter ist keine Pause.md",
+    "aenderung": "blog/2026-11-02 Ein gutes System bewahrt seine Veraenderbarkeit.md"
   }
 }

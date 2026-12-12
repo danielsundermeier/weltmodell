@@ -1,0 +1,43 @@
+{
+  "id": "eudaimonia",
+  "stand": "2026-12-12",
+  "begriff": "Eudaimonia und das gute Leben",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Ein gutes Leben umfasst viele Bereiche. Ihre Passung ist entscheidend. Auch ein trauriger Mensch kann mit sich im Reinen sein."
+  },
+  "deutung": {
+    "quellen": [
+      "2022-01-11",
+      "2023-08-09",
+      "2023-09-30",
+      "2024-12-03",
+      "2025-02-20",
+      "2026-09-27",
+      "werk",
+      "gespraech"
+    ],
+    "these": "Die frühen Ziele verteilen sich auf acht Lebensbereiche. Die spätere Frage lautet, wie diese im gegenwärtigen Leben zusammenfinden. Ein guter Tag darf auch Unfertiges enthalten.",
+    "grenze": "Eine Liste erledigter Aufgaben erfasst weder eine Begegnung noch die Freiheit, länger zu bleiben."
+  },
+  "offen": [
+    "Wo wird die Idee des guten Lebens selbst zur Vorschrift, die dem wirklichen Tag im Weg steht?"
+  ],
+  "verweise": {
+    "arete": "Wie wird der Moment beurteilt?",
+    "passung": "Wie wirken Bereiche zusammen?",
+    "spiel": "Was darf offen bleiben?",
+    "beziehung": "Wer ist mit im Bild?",
+    "infrastruktur": "Welche Bedingungen lassen sich gestalten?"
+  },
+  "quellen": {
+    "2022-01-11": "blog/2022-01-11_Ziele-fuer-2027.md",
+    "2023-08-09": "blog/2023-08-09 Eudamonie.md",
+    "2023-09-30": "blog/2023-09-30 Tage als Meisterwerke.md",
+    "2024-12-03": "blog/2024-12-03 Und statt Oder.md",
+    "2025-02-20": "blog/2025-02-20 Zusammenführen.md",
+    "2026-09-27": "blog/2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md",
+    "werk": "d15r/resources/markdown/welcome/answer.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

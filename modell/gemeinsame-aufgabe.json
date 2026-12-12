@@ -5,7 +5,8 @@
   "deutung": {
     "quellen": [
       "essay",
-      "buch"
+      "buch",
+      "2022-05-07"
     ],
     "these": "Der Essay erwägt, ob die gemeinsame Arbeit am Verstehen der Welt Menschen ohne äußeren Feind verbinden könnte. Menschen teilen Erfahrungen als Lernende, Gleichgestellte und Mentoren. Der Buchabschnitt greift denselben Gedankengang auf.",
     "grenze": "Die Übertragung ist eine Hoffnung. Ein einziges verbindliches Erklärungsmodell könnte gerade den Widerspruch verdrängen, von dem Lernen lebt."
@@ -15,10 +16,12 @@
   ],
   "verweise": {
     "global-lokal": "Wie aus vielen Versuchen gemeinsames Wissen entsteht",
-    "buch-des-lebens": "Freiwillige Beteiligung bewahren"
+    "buch-des-lebens": "Freiwillige Beteiligung bewahren",
+    "evolution": "Wie bleibt das Ziel korrigierbar?"
   },
   "quellen": {
     "essay": "blog/2026-02-03 Ein moralisches Äquivalent zum Krieg.md",
-    "buch": "d15r/resources/markdown/eudaimonica/worldbuilding.md#Weltmodell"
+    "buch": "d15r/resources/markdown/eudaimonica/worldbuilding.md#Weltmodell",
+    "2022-05-07": "blog/2022-05-07 Ziel für die Menschheit.md"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "id": "spiel",
+  "stand": "2026-12-12",
+  "begriff": "Das offene Spiel des Lebens",
+  "deutung": {
+    "quellen": [
+      "2022-01-20",
+      "2024-11-26",
+      "2024-12-27",
+      "2026-03-08",
+      "2026-03-22",
+      "2026-07-26",
+      "werk"
+    ],
+    "these": "Die Spielmetapher verschiebt sich vom Erreichen einzelner Ziele zur Fähigkeit, das eigene Spiel zu wählen, zu verändern und gemeinsam weiterzuspielen.",
+    "grenze": "Ein Spielbild kann zu einer Rangliste verführen. Es erklärt weder jede Erfahrung noch rechtfertigt es Leid als Trainingsaufgabe."
+  },
+  "offen": [
+    "Wer legt die Regeln fest und kann ein Mitspieler sie ablehnen?"
+  ],
+  "verweise": {
+    "quest": "Wie wird aus einem Problem eine Aufgabe?",
+    "freiheit": "Kann ich das Spiel wechseln?",
+    "kapazitaet": "Was ist im nächsten Durchlauf möglich?"
+  },
+  "quellen": {
+    "2022-01-20": "blog/2022-01-20 Das Leben ist ein Computerspiel.md",
+    "2024-11-26": "blog/2024-11-26 Das Leben als Computerspiel.md",
+    "2024-12-27": "blog/2024-12-27 Balance und Rhythmen.md",
+    "2026-03-08": "blog/2026-03-08 Eudaimonica – Regel 0.md",
+    "2026-03-22": "blog/2026-03-22 Eudaimonica – Regel 2.md",
+    "2026-07-26": "blog/2026-07-26 Welches Spiel wollen wir spielen?.md",
+    "werk": "d15r/resources/markdown/eudaimonica/eudaimonica.md"
+  }
+}

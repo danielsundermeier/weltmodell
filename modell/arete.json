@@ -1,0 +1,35 @@
+{
+  "id": "arete",
+  "stand": "2026-12-12",
+  "begriff": "Areté und die Lücke",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Zur Lücke gehört die Wahrnehmung dessen, was im gegenwärtigen Fähigkeitsrahmen wirklich wichtig ist. Bloße Übereinstimmung mit der eigenen Überzeugung genügt nicht."
+  },
+  "deutung": {
+    "quellen": [
+      "2023-12-23",
+      "2024-06-24",
+      "2025-06-15",
+      "2026-09-12",
+      "gespraech"
+    ],
+    "these": "Wer abends müde weiterarbeitet, kann trotz großer Anstrengung an dem vorbeigehen, was der Moment verlangt. Dieselbe Tätigkeit kann an zwei Tagen eine andere Bedeutung haben.",
+    "grenze": "Rückblickendes Wissen darf die damaligen Möglichkeiten nicht künstlich vergrößern. Die Vorstellung des eigenen Potenzials kann sich zugleich weiterentwickeln."
+  },
+  "offen": [
+    "Worauf konnte ich damals tatsächlich aufmerksam werden, und was erfahre ich erst aus den Folgen?"
+  ],
+  "verweise": {
+    "wahrnehmung": "Erkennen gehört schon zum Handeln.",
+    "eudaimonia": "Mit sich im Reinen sein",
+    "ausrichtung": "Welche Rolle spielt das Ziel?"
+  },
+  "quellen": {
+    "2023-12-23": "blog/2023-12-23 Lebensphilosophie 0.1.md",
+    "2024-06-24": "blog/2024-06-24 Eudaimonia Architekt.md",
+    "2025-06-15": "blog/2025-06-15 Das System.md",
+    "2026-09-12": "blog/2026-09-12 Wenn Erschöpfung wie Dringlichkeit klingt.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

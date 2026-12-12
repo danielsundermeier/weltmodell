@@ -1,0 +1,39 @@
+{
+  "id": "creator",
+  "stand": "2026-12-12",
+  "begriff": "Creator und Erinnerung",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel möchte einem Creator folgen, der aus seinen Tätigkeiten und Gesprächen entsteht und dieselbe Situation anders sehen kann. Beide können voneinander lernen."
+  },
+  "deutung": {
+    "quellen": [
+      "2022-05-03",
+      "2025-11-09",
+      "2026-08-03",
+      "2026-08-23",
+      "2026-09-05",
+      "werk",
+      "gespraech"
+    ],
+    "these": "Ein später gelesener Text kann etwas wieder zugänglich machen, das im Gespräch einmal klar war. Eine andere Perspektive kann auch auf Kosten und vergessene Alternativen aufmerksam machen.",
+    "grenze": "Ein generierter Satz ist kein unabhängiger Beleg für Daniels Leben. Eine mögliche Zukunft muss als solche erkennbar bleiben."
+  },
+  "offen": [
+    "Welche frühere Entscheidung liest sich aus heutiger Sicht anders?"
+  ],
+  "verweise": {
+    "lernen": "Was ändert die Begegnung?",
+    "buch-des-lebens": "Woher stammt eine Erinnerung?",
+    "selbstwert": "Wann wird ein Vorbild zum Druck?"
+  },
+  "quellen": {
+    "2022-05-03": "blog/2022-05-03 Schreiben.md",
+    "2025-11-09": "blog/2025-11-09 Individuelle Philosophie.md",
+    "2026-08-03": "blog/2026-08-03 Das Bewusstsein meiner Philosophie.md",
+    "2026-08-23": "blog/2026-08-23 Wenn du dich an mich erinnerst.md",
+    "2026-09-05": "blog/2026-09-05 Das Buch, das seinen Ausgang nicht kennt.md",
+    "werk": "d15r/resources/markdown/welcome/why-ai.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

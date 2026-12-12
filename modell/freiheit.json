@@ -1,0 +1,33 @@
+{
+  "id": "freiheit",
+  "stand": "2026-12-12",
+  "begriff": "Freiheit und echte Alternativen",
+  "deutung": {
+    "quellen": [
+      "2022-02-16",
+      "2022-07-24",
+      "2024-12-06",
+      "2025-10-12",
+      "2026-09-04",
+      "2026-12-09"
+    ],
+    "these": "Freiheit erscheint als finanzieller Spielraum, als Zeit zwischen Impuls und Handlung und als reale Möglichkeit, eine Beziehung oder Organisation zu verlassen.",
+    "grenze": "Viele theoretische Optionen können das Handeln erschweren. Eine Wahl mit existenziellen Folgekosten ist nur bedingt zugänglich."
+  },
+  "offen": [
+    "Was würde morgen anders gewählt, wenn eine Ablehnung wirklich möglich wäre?"
+  ],
+  "verweise": {
+    "macht": "Wer kontrolliert die Ausgänge?",
+    "sicherheit": "Welche Verluste sind tragbar?",
+    "beziehung": "Wann ist Bleiben freiwillig?"
+  },
+  "quellen": {
+    "2022-02-16": "blog/2022-02-16 Unabhaengigkeit.md",
+    "2022-07-24": "blog/2022-07-24 Unabhängigkeit.md",
+    "2024-12-06": "blog/2024-12-06 Freiheit.md",
+    "2025-10-12": "blog/2025-10-12 Freier Wille.md",
+    "2026-09-04": "blog/2026-09-04 Was von einer Beziehung bleibt.md",
+    "2026-12-09": "blog/2026-12-09 Freiheit wächst zwischen Impuls und Handlung.md"
+  }
+}

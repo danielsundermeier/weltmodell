@@ -1,0 +1,33 @@
+{
+  "id": "gleichgewicht",
+  "stand": "2026-12-12",
+  "begriff": "Dynamisches Gleichgewicht",
+  "deutung": {
+    "quellen": [
+      "2022-03-25",
+      "2024-12-27",
+      "2025-11-30",
+      "2025-12-29",
+      "2026-04-05",
+      "2026-09-08"
+    ],
+    "these": "Wieder ins Gleichgewicht zu finden kann bedeuten, nach einer Veränderung ein neues Verhältnis zwischen Kräften zu finden. Ein Rhythmus kann diese Bewegung tragen.",
+    "grenze": "Ein vertrauter Zustand kann auch durch ständige Kontrolle stabil bleiben. Seine Dauer sagt wenig über die Freiheit der Beteiligten."
+  },
+  "offen": [
+    "Woran erkenne ich, dass eine Rückkehr eine andere Form braucht?"
+  ],
+  "verweise": {
+    "rhythmus": "Was macht Übergänge leichter?",
+    "passung": "Welche Kräfte ergänzen sich?",
+    "koerper": "Wie verändert sich das Erleben?"
+  },
+  "quellen": {
+    "2022-03-25": "blog/2022-03-25 Balance.md",
+    "2024-12-27": "blog/2024-12-27 Balance und Rhythmen.md",
+    "2025-11-30": "blog/2025-11-30 Gleichgewicht.md",
+    "2025-12-29": "blog/2025-12-29 Innerer Lagrange-Punkt.md",
+    "2026-04-05": "blog/2026-04-05 Eudaimonica – Regel 4.md",
+    "2026-09-08": "blog/2026-09-08 Baum statt Fundament.md"
+  }
+}

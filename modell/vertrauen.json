@@ -1,0 +1,33 @@
+{
+  "id": "vertrauen",
+  "stand": "2026-12-12",
+  "begriff": "Vertrauen und Korrigierbarkeit",
+  "deutung": {
+    "quellen": [
+      "2022-08-22",
+      "2024-03-24",
+      "2025-08-24",
+      "2026-08-16",
+      "2026-09-13",
+      "2026-11-22"
+    ],
+    "these": "Ein überschaubares Risiko erlaubt eine Erfahrung, die weder Zuspruch noch eine Garantie ersetzen. Die Reaktion auf einen Fehler prägt mit, ob das nächste Risiko möglich ist.",
+    "grenze": "Offenheit muss freiwillig bleiben. Ein tatsächlich unzuverlässiges Gegenüber braucht Grenzen."
+  },
+  "offen": [
+    "Wie reagiert das Gegenüber, wenn ich widerspreche?"
+  ],
+  "verweise": {
+    "sicherheit": "Was macht das Risiko tragbar?",
+    "lernen": "Was lässt sich gemeinsam korrigieren?",
+    "beziehung": "Wie viel Nähe ist gewollt?"
+  },
+  "quellen": {
+    "2022-08-22": "blog/2022-08-22 Verletzlichkeit.md",
+    "2024-03-24": "blog/2024-03-24 Antifragiles Selbstvertrauen.md",
+    "2025-08-24": "blog/2025-08-24 Vertrauen.md",
+    "2026-08-16": "blog/2026-08-16 Vertrauen beginnt mit einem kleinen Risiko.md",
+    "2026-09-13": "blog/2026-09-13 Vertrauen ist kein Sprung.md",
+    "2026-11-22": "blog/2026-11-22 Ein sicherer Raum nimmt die Arbeit nicht ab.md"
+  }
+}

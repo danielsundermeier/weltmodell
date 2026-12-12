@@ -1,0 +1,36 @@
+{
+  "id": "eudaimonium",
+  "stand": "2026-12-12",
+  "begriff": "Eudaimonium und Stipendium",
+  "deutung": {
+    "quellen": [
+      "2022-03-23",
+      "2022-04-14",
+      "2022-07-09",
+      "2025-04-06",
+      "2026-02-04",
+      "2026-08-28",
+      "2026-11-17"
+    ],
+    "these": "Die Idee eines Orts zur Entwicklung wird im ersten Stipendiaten zum Selbstversuch. Später lässt sich die Reihenfolge umkehren. Erst wächst eine geteilte Praxis, aus der sich ein Bedarf für Räume ergeben kann.",
+    "grenze": "Was für die erste Person funktioniert, kann bei der zweiten scheitern. Die Möglichkeit einer Gemeinschaft garantiert noch keine Zugehörigkeit."
+  },
+  "offen": [
+    "Was muss schon zwischen zwei Menschen funktionieren, damit ein Gebäude ihnen wirklich hilft?"
+  ],
+  "verweise": {
+    "infrastruktur": "Die Rolle des Architekten",
+    "versorgung": "Wer erhält Zeit?",
+    "beziehung": "Was trägt die Gemeinschaft?",
+    "global-lokal": "Was kann jemand anders übernehmen?"
+  },
+  "quellen": {
+    "2022-03-23": "blog/2022-03-23 Ort der Persönlichkeitsentwicklung.md",
+    "2022-04-14": "blog/2022-04-14 Wohngemeinschaft.md",
+    "2022-07-09": "blog/2022-07-09 Stipendien.md",
+    "2025-04-06": "blog/2025-04-06 Eudaimonium.md",
+    "2026-02-04": "blog/2026-02-04 Das Wohnzimmer unserer Gesellschaft.md",
+    "2026-08-28": "blog/2026-08-28 Stipendiat Nummer eins.md",
+    "2026-11-17": "blog/2026-11-17 Die Orte kommen zum Schluss.md"
+  }
+}

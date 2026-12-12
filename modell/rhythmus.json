@@ -1,0 +1,41 @@
+{
+  "id": "rhythmus",
+  "stand": "2026-12-12",
+  "begriff": "Rhythmus und Rückkehr",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Im Sommer kamen Bewegung, Gespräche, Training, Ernährung und Arbeit ohne inneren Zwang zusammen. Der Rhythmus war entscheidend."
+  },
+  "deutung": {
+    "quellen": [
+      "2022-02-12",
+      "2023-08-25",
+      "2024-02-11",
+      "2024-05-12",
+      "2026-10-03",
+      "2026-11-03",
+      "2026-12-12",
+      "gespraech"
+    ],
+    "these": "Ein Plan kann helfen, Zusammenhänge zu spüren. Später kann die Planerfüllung das Spüren verdrängen. Beim Spaziergang können Arbeit, Begegnung, Ruhe und eine neue Idee ineinandergreifen.",
+    "grenze": "Der Sommer belegt keine universelle Reihenfolge. Eine Unterbrechung kann selbst das sein, was der Tag braucht."
+  },
+  "offen": [
+    "Was erleichtert sowohl das Beginnen als auch das Aufhören?"
+  ],
+  "verweise": {
+    "gleichgewicht": "Veränderung über die Zeit",
+    "wahrnehmung": "Was wird im Wechsel bemerkbar?",
+    "passung": "Welche Tätigkeiten tragen einander?"
+  },
+  "quellen": {
+    "2022-02-12": "blog/2022-02-12 Zyklen.md",
+    "2023-08-25": "blog/2023-08-25 Intuition.md",
+    "2024-02-11": "blog/2024-02-11 Gute schlechte Tage.md",
+    "2024-05-12": "blog/2024-05-12 Übernommen.md",
+    "2026-10-03": "blog/2026-10-03 Ein Rhythmus lässt die Zukunft offen.md",
+    "2026-11-03": "blog/2026-11-03 Ein Rhythmus ist Infrastruktur fuer Wahrnehmung.md",
+    "2026-12-12": "blog/2026-12-12 Eine Routine ist kein Ort zum Verstecken.md",
+    "gespraech": "Gespräch zum Intellectual Partner, Dezember 2026. Daniels eigene Klärung, paraphrasiert."
+  }
+}

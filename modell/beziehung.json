@@ -1,0 +1,38 @@
+{
+  "id": "beziehung",
+  "stand": "2026-12-12",
+  "begriff": "Begegnung und Zugehörigkeit",
+  "deutung": {
+    "quellen": [
+      "2022-01-13",
+      "2022-06-28",
+      "2024-05-26",
+      "2025-02-20",
+      "2025-12-14",
+      "2026-09-25",
+      "2026-12-02",
+      "werk"
+    ],
+    "these": "Die offene Tür dreht die gewohnte Reihenfolge um. Menschen kommen zusammen und entscheiden erst dann, was sie tun. Ein Gespräch, ein Essen oder bloßes Dasein darf für sich stehen.",
+    "grenze": "Eine Gruppe kann leicht wirken und für Außenstehende trotzdem schwer zugänglich sein. Nützlichkeit garantiert keine Nähe."
+  },
+  "offen": [
+    "Wer kann hier auch an einem Tag kommen, an dem er nichts beizutragen hat?"
+  ],
+  "verweise": {
+    "vertrauen": "Was darf ich zeigen?",
+    "selbstwert": "Muss ich meinen Platz verdienen?",
+    "eudaimonium": "Welche Orte machen Begegnung leicht?",
+    "passung": "Was entsteht zwischen uns?"
+  },
+  "quellen": {
+    "2022-01-13": "blog/2022-01-13 Ziele 2027 Familie und Freunde.md",
+    "2022-06-28": "blog/2022-06-28 Freundschaften.md",
+    "2024-05-26": "blog/2024-05-26 Kleine Momente der Liebe.md",
+    "2025-02-20": "blog/2025-02-20 Zusammenführen.md",
+    "2025-12-14": "blog/2025-12-14 Lagerfeuer.md",
+    "2026-09-25": "blog/2026-09-25 Wirklich gesehen werden.md",
+    "2026-12-02": "blog/2026-12-02 Wenn Nützlichkeit Nähe ersetzen soll.md",
+    "werk": "d15r/resources/markdown/eudaimonica/meta.md"
+  }
+}

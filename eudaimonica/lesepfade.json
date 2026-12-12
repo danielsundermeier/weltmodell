@@ -1,0 +1,56 @@
+{
+  "avatar": {
+    "datei": "avatar.md",
+    "modell": ["koerper", "signal", "wahrnehmung", "rhythmus"],
+    "frage": "Wann hilft eine Kennzahl dem Gespür und wann tritt sie an dessen Stelle?",
+    "gegenprobe": "Die Zahl stimmt, doch das Erleben verlangt eine Pause."
+  },
+  "universe": {
+    "datei": "universe.md",
+    "modell": ["realitaet", "natur", "fraktal", "schoenheit"],
+    "frage": "Wie gelangt der Kirschbaum vom Garten in ein Modell gesellschaftlicher Beziehungen?",
+    "gegenprobe": "Ein schönes Bild verschleiert einen Interessenkonflikt zwischen den Beteiligten."
+  },
+  "play": {
+    "datei": "play.md",
+    "modell": ["eudaimonia", "arete", "spiel", "quest", "ausrichtung", "selbstwert"],
+    "frage": "Wann ist es ein guter Zug, mitten in einer Aufgabe aufzuhören?",
+    "gegenprobe": "Dieselbe Unterbrechung kann Schutz, Vermeidung oder die passende Antwort sein."
+  },
+  "multiplayer": {
+    "datei": "multiplayer.md",
+    "modell": ["infrastruktur", "eudaimonium", "versorgung", "rechenzentrum", "beziehung", "gestaltung"],
+    "frage": "Welche Räume und Dienste darf eine Gemeinschaft voraussetzen, ohne für Menschen das gute Leben zu definieren?",
+    "gegenprobe": "Das automatisierte Essen spart Zeit und beseitigt die einzige tägliche Begegnung."
+  },
+  "worldbuilding": {
+    "datei": "worldbuilding.md",
+    "modell": ["global-lokal", "gemeinsame-aufgabe", "macht", "freiheit", "buch-des-lebens"],
+    "frage": "Wie wird ein lokaler Irrtum für andere sichtbar, ohne dass seine Urheber ihr Leben offenlegen müssen?",
+    "gegenprobe": "Eine Stadt kann die gemeinsame Empfehlung nur ablehnen, wenn sie auf Versorgung verzichtet."
+  },
+  "meta": {
+    "datei": "meta.md",
+    "modell": ["holon", "passung", "doppelte-aufwaertsspirale", "kapazitaet", "gleichgewicht"],
+    "frage": "Welche Beziehung macht etwas möglich, das keines der Teile allein könnte?",
+    "gegenprobe": "Kontrolle und Umgehung wachsen gemeinsam. Beide lernen, doch ihr Spielraum schrumpft."
+  },
+  "tutorial": {
+    "datei": "mythology/tutorial/tutorial.md",
+    "modell": ["sicherheit", "vertrauen", "lernen", "evolution"],
+    "frage": "An welcher früheren Gewissheit merkt die Hauptfigur zuerst, dass ihre Karte unvollständig ist?",
+    "gegenprobe": "Ein misslungener Versuch bringt relevante Information, obwohl die Hauptfigur noch keinen Erfolg sieht."
+  },
+  "lets-play": {
+    "datei": "mythology/lets-play/lets-play.md",
+    "modell": ["buch-des-lebens", "creator", "beziehung", "rhythmus"],
+    "frage": "Wie würde die Protagonistin dieselbe Episode in drei Lebensaltern erzählen?",
+    "gegenprobe": "Der Rückblick legt einen Plan nahe, von dem die damalige Figur nichts wusste."
+  },
+  "new-game-plus": {
+    "datei": "mythology/new-game-plus/new-game-plus.md",
+    "modell": ["technologie", "gemeinsame-aufgabe", "evolution", "fraktal"],
+    "frage": "Wie lässt sich gemeinsame Begeisterung für ein Großprojekt mit dem Recht zum Widerspruch verbinden?",
+    "gegenprobe": "Die intelligenteste Lösung nimmt der nächsten Generation die Möglichkeit, sich anders zu entscheiden."
+  }
+}
