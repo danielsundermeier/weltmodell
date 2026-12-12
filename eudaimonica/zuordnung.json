@@ -1,0 +1,23 @@
+{
+  "play": {
+    "kapitel": "Der Körper als Wegweiser",
+    "modell": ["wahrnehmung", "signal"],
+    "annahme": "Der Wunsch nach Abschluss macht eine bequeme Erklärung glaubwürdig.",
+    "gegenprobe": "Wenn die Aufgabe nach dem Aussteigen sofort wieder klar ist, war die Unruhe im Bus womöglich entscheidend.",
+    "redaktion": "Die Formulierung, der Körper zeige, was wirklich wahr ist, mit dem folgenden Absatz über Hinweise abgleichen. Auch im Gleichgewicht kann eine Deutung falsch sein."
+  },
+  "multiplayer": {
+    "kapitel": "Finanzierung",
+    "modell": ["signal", "wahrnehmung"],
+    "annahme": "Die Stadt kann betroffene Menschen erreichen, die in ihren Messungen fehlen.",
+    "gegenprobe": "Auch bei passender Abfahrt bleibt der Bus leer. Welche anderen Wege, Kosten oder Bedürfnisse wurden übersehen?",
+    "redaktion": "Den steigenden Preis als Anlass zur Untersuchung behandeln. Der Preis allein erklärt keine Ineffizienz. Kosten je Fahrgast und Fahrpreis trennen."
+  },
+  "worldbuilding": {
+    "kapitel": "Weltmodell",
+    "modell": ["wahrnehmung", "signal"],
+    "annahme": "Eine andere Stadt kann relevante Unterschiede erkennen, wenn sie den Anlass und die Grenzen eines lokalen Versuchs kennt.",
+    "gegenprobe": "Zwei Städte erhalten denselben Bericht und übersehen beide eine lokale Bedingung. Welche Rückfrage an Betroffene hätte den Fehler sichtbar gemacht?",
+    "redaktion": "Die im Buch offene Übertragbarkeit zwischen Ebenen durchspielen. Verkehrsnetze teilen Erfahrungen über Menschen und Institutionen. Ein gemeinsames planetarisches Bewusstsein wird dafür nicht vorausgesetzt."
+  }
+}

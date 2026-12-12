@@ -1,0 +1,31 @@
+{
+  "id": "wahrnehmung",
+  "stand": "2026-12-12",
+  "begriff": "Wahrnehmung",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Was kann ich unter den tatsächlichen Bedingungen dieses Moments als wichtig erkennen? Diese Wahrnehmung gehört selbst zu dem, was ich in diesem Moment leisten kann.",
+    "verzerrung": "Angst, erlernte Überzeugungen und auch ein sehnlich gewünschtes Ziel können beeinflussen, welche Hinweise ich ernst nehme und wie ich sie deute.",
+    "beispiel": "Ich möchte weiterarbeiten. Wenn ich Schlaf brauche, kann konzentriertes Weiterarbeiten die Lücke zu dem, was mir jetzt möglich wäre, vergrößern.",
+    "grenze": "Traurigkeit ist mit dem Gefühl vereinbar, mit sich im Reinen zu sein. Angenehmes Erleben allein sagt wenig darüber aus, ob mein Handeln zur Situation passt."
+  },
+  "deutung": {
+    "quellen": ["intuition", "gefuehl", "rhythmus"],
+    "these": "Ein vertrauter Ablauf kann Aufmerksamkeit freigeben. Sobald die Erfüllung des Plans zum Maßstab wird, kann er dieselben Hinweise verdecken, die man mit seiner Hilfe erkennen wollte.",
+    "pruefung": "Welche Beobachtung würde mich veranlassen, meinen bevorzugten nächsten Schritt zu ändern?",
+    "grenze": "Ein Signal verdient Aufmerksamkeit. Seine Ursache und die angemessene Antwort können noch offen sein."
+  },
+  "offen": [
+    "Woran erkenne ich früh genug, dass sich die Funktion einer hilfreichen Routine verändert hat?",
+    "Wer kann eine gemeinsame Deutung korrigieren, wenn die Folgen einer Entscheidung für andere spürbar werden?"
+  ],
+  "verweise": {
+    "signal": "Welche Unterscheidung hilft bei der Übertragung auf andere Ebenen?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, Gespräch zur Wahrnehmung und zur Lücke, Dezember 2026. Paraphrase der Korrekturen zu Müdigkeit und Traurigkeit.",
+    "intuition": "blog/2023-08-25 Intuition.md",
+    "gefuehl": "blog/2026-09-24 Ein Gefühl ist noch kein Urteil.md",
+    "rhythmus": "blog/2026-11-03 Ein Rhythmus ist Infrastruktur fuer Wahrnehmung.md"
+  }
+}
