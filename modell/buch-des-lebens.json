@@ -13,24 +13,27 @@
     "grenze": "Die Person entscheidet, was sie aufzeichnet, vergisst und zu welchem Zweck sie etwas teilt. Zugang zu Hilfe darf keine Offenlegung voraussetzen."
   },
   "offen": [
-    "Was lässt sich über einen Versuch teilen, ohne die Lebensgeschichte preiszugeben?"
+    "Was lässt sich über einen Versuch teilen, ohne die Lebensgeschichte preiszugeben?",
+    "Woran merkt eine Stadt beim nächsten Versuch, dass ein früherer Eintrag geholfen hat?"
   ],
   "verweise": {
     "global-lokal": "Vom freiwillig geteilten Versuch zum übertragbaren Muster",
     "wahrnehmung": "Erkennen, welche Erfahrung zur jetzigen Situation passt",
     "creator": "Wie begegnet mir meine Geschichte wieder?",
     "lernen": "Wo verändert Erzählen das Verständnis?",
-    "fraktal": "Welche Regel übersteht den Perspektivwechsel?"
+    "fraktal": "Welche Regel übersteht den Perspektivwechsel?",
+    "holon": "Wessen Erfahrung wird auf dieser Ebene festgehalten?",
+    "kapazitaet": "Welche Handlung wird durch einen Eintrag möglich?"
   },
   "quellen": {
     "verlauf": "blog/2026-09-05 Das Buch, das seinen Ausgang nicht kennt.md",
     "souveraenitaet": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md",
-    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell.",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell. Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
     "beziehungen": "knowledge/leben/beziehungen.md#Perpektive",
     "2025-03-27": "blog/2025-03-27 Blinder Fleck.md"
   },
   "position": {
     "quelle": "gespraech",
-    "kern": "Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar."
+    "kern": "Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar. Jede Ebene führt ein eigenes Buch des Lebens, vom Menschen über Unternehmen, Städte und Regionen bis zur Menschheit. Für Daniel baut jeder dokumentierte Satz ein Stück Kapazität auf."
   }
 }

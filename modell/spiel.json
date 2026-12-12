@@ -12,9 +12,10 @@
       "2026-07-26",
       "werk",
       "2026-09-01",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-09-06"
     ],
-    "these": "Die Spielmetapher verschiebt sich vom Erreichen einzelner Ziele zur Fähigkeit, das eigene Spiel zu wählen, zu verändern und gemeinsam weiterzuspielen. Im Sommer ergibt sich eine Begegnung aus der vorherigen. In der Wohnung bietet YouTube den nächsten Schritt von selbst an. Die Zahl denkbarer Möglichkeiten sagt wenig darüber aus, welche gerade erreichbar sind.",
+    "these": "Die Spielmetapher verschiebt sich vom Erreichen einzelner Ziele zur Fähigkeit, das eigene Spiel zu wählen, zu verändern und gemeinsam weiterzuspielen. Im Sommer ergibt sich eine Begegnung aus der vorherigen. In der Wohnung bietet YouTube den nächsten Schritt von selbst an. Die Zahl denkbarer Möglichkeiten sagt wenig darüber aus, welche gerade erreichbar sind. Eine mögliche Lesart der Jeansgeschichte verbindet Verantwortung mit dem Erhalt der eigenen Spielfreude.",
     "grenze": "Ein Spielbild kann zu einer Rangliste verführen. Es erklärt weder jede Erfahrung noch rechtfertigt es Leid als Trainingsaufgabe."
   },
   "offen": [
@@ -25,7 +26,8 @@
     "freiheit": "Kann ich das Spiel wechseln?",
     "kapazitaet": "Was ist im nächsten Durchlauf möglich?",
     "intelligenz": "Wie wird freie Zeit zur Denkaufgabe?",
-    "sicherheit": "Wer kann mitspielen?"
+    "sicherheit": "Wer kann mitspielen?",
+    "global-lokal": "Wann wird aus meinem Anliegen eine gemeinsame Aufgabe?"
   },
   "quellen": {
     "2022-01-20": "blog/2022-01-20 Das Leben ist ein Computerspiel.md",
@@ -35,12 +37,13 @@
     "2026-03-22": "blog/2026-03-22 Eudaimonica – Regel 2.md",
     "2026-07-26": "blog/2026-07-26 Welches Spiel wollen wir spielen?.md",
     "werk": "d15r/resources/markdown/eudaimonica/eudaimonica.md",
-    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
+    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit. Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
     "2026-09-01": "blog/2026-09-01 Das Leben braucht keinen Ersatz.md",
-    "2026-12-07": "blog/2026-12-07 Wenn der Raum keine Handlung anbietet.md"
+    "2026-12-07": "blog/2026-12-07 Wenn der Raum keine Handlung anbietet.md",
+    "2026-09-06": "blog/2026-09-06 Die Jeans ist nicht das Problem.md"
   },
   "position": {
     "quelle": "gespraech",
-    "kern": "Daniel hält das Leben für das beste Spiel. Trotz unzähliger Möglichkeiten erleben Menschen Langeweile und flüchten in Ablenkung. Er möchte immer mehr Menschen die Teilnahme ermöglichen."
+    "kern": "Daniel hält das Leben für das beste Spiel. Trotz unzähliger Möglichkeiten erleben Menschen Langeweile und flüchten in Ablenkung. Er möchte immer mehr Menschen die Teilnahme ermöglichen. Daniel vermutet, dass sinnlose Jobs, schlechte Passung und ungünstige Systeme den größten Teil der Kapazität binden. Menschen können besser spielen, ohne intelligenter werden zu müssen. Er hält das Potenzial für grenzenlos, weil aus besseren Grundlagen immer neue Ebenen entstehen können. Dazu gehört für ihn das Erwachsenwerden."
   }
 }

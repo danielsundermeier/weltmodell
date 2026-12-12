@@ -6,7 +6,9 @@
     "quellen": [
       "handeln",
       "loesen",
-      "fertigen"
+      "fertigen",
+      "2024-11-19",
+      "liebe"
     ],
     "these": "Lokale Versuche liefern Erfahrungen unter unterschiedlichen Bedingungen. Vergleiche können eine gemeinsame Ursache sichtbar machen. Am nächsten Ort wird geprüft, welche Bedingungen zutreffen. Auch eine gescheiterte Übertragung verändert die gemeinsame Erklärung.",
     "grenze": "Ein verbreitetes Muster kann eine lokale Ausnahme verdecken. Eine Anpassung vor Ort kann Folgen für andere Orte haben."
@@ -19,11 +21,19 @@
     "wahrnehmung": "Den neuen Kontext lesen",
     "rechenzentrum": "Wo könnten lokale Varianten simuliert werden?",
     "gemeinsame-aufgabe": "Was verbindet unabhängige Versuche?",
-    "macht": "Was kann vor Ort abgelehnt werden?"
+    "macht": "Was kann vor Ort abgelehnt werden?",
+    "versorgung": "Wie werden geteilte Lösungen zur gemeinsamen Grundlage?"
   },
   "quellen": {
     "handeln": "blog/2026-10-16 Evolution statt Utopia.md",
     "loesen": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md",
-    "fertigen": "blog/2026-12-05 Der Replikator beginnt mit einer kleinen Zelle.md"
+    "fertigen": "blog/2026-12-05 Der Replikator beginnt mit einer kleinen Zelle.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
+    "2024-11-19": "blog/2024-11-19 Bestimmung.md",
+    "liebe": "d15r/resources/markdown/eudaimonica/worldbuilding.md#Liebe"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Menschen lösen eigene Probleme und teilen die Lösungen. Sobald ein Problem auch andere betrifft und einer allein es nicht mehr lösen kann, wird es zur gemeinsamen Aufgabe. Im Wettbewerb der Liebe profitieren alle, egal wer gewinnt."
   }
 }

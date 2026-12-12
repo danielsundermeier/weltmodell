@@ -7,25 +7,27 @@
       "2026-11-05",
       "2026-11-12",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-07-29"
     ],
     "these": "Wenn jede freie Stunde zur Optimierungsaufgabe wird, kann mehr Denken weitere Alternativen erzeugen. Die Frage, was im Sommer den nächsten Schritt nahelegte, macht dagegen konkrete Bedingungen sichtbar.",
     "grenze": "Auch die Suche nach der perfekten Frage kann einen Versuch aufschieben."
   },
   "verweise": {
     "wahrnehmung": "Welche Beobachtung verändert die Frage?",
-    "spiel": "Wer hat die Aufgabe gestellt?",
+    "spiel": "Was heißt es, besser zu spielen?",
     "evolution": "Welche kleine Erfahrung könnte den Vergleich entscheiden?"
   },
   "quellen": {
-    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit.",
+    "gespraech": "Daniel, 12. Dezember 2026, Gespräch über Intelligenz und das Potenzial der Menschheit. Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
     "2026-11-05": "blog/2026-11-05 Denken war nie alles.md",
     "2026-11-12": "blog/2026-11-12 Die Kunst liegt vor der Loesung.md",
     "2026-12-07": "blog/2026-12-07 Wenn der Raum keine Handlung anbietet.md",
-    "2026-12-08": "blog/2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md"
+    "2026-12-08": "blog/2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md",
+    "2026-07-29": "blog/2026-07-29 Wenn Ruhe sichtbar wird.md"
   },
   "position": {
     "quelle": "gespraech",
-    "kern": "Für Daniel ist es wichtiger zu erkennen, welche Frage sich gerade zu stellen lohnt, als besonders viel Lösungskraft zu haben."
+    "kern": "Für Daniel ist es wichtiger zu erkennen, welche Frage sich gerade zu stellen lohnt, als besonders viel Lösungskraft zu haben. Sein Beispiel führt von der Suche nach der besten Diät zur Frage, warum er zu viel isst."
   }
 }

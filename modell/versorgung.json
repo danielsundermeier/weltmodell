@@ -9,9 +9,10 @@
       "2025-12-22",
       "2026-02-08",
       "2026-02-22",
-      "2026-09-02"
+      "2026-09-02",
+      "2022-04-13"
     ],
-    "these": "Die Idee einer Stiftung verbindet finanzielle Unabhängigkeit mit der Finanzierung unverplanter Zeit für andere. In späteren Entwürfen wird Versorgung zu einer möglichen Voraussetzung freiwilligen Beitragens.",
+    "these": "Die Idee einer Stiftung verbindet finanzielle Unabhängigkeit mit der Finanzierung unverplanter Zeit für andere. In späteren Entwürfen wird Versorgung zu einer möglichen Voraussetzung freiwilligen Beitragens. Die persönliche Dividende von 2022 ist ein früher Vergleich. Wie die gemeinsame Versorgung finanziert wird, bleibt offen.",
     "grenze": "Dass unter sicheren Bedingungen alle notwendigen Arbeiten freiwillig übernommen werden, bleibt eine offene Annahme. Der Entwurf ist keine Wirtschaftlichkeitsrechnung."
   },
   "offen": [
@@ -21,7 +22,8 @@
     "eudaimonium": "Wie sieht Förderung im Kleinen aus?",
     "sicherheit": "Was entfällt an Druck?",
     "macht": "Wer verfügt über die Mittel?",
-    "natur": "Wie erneuern sich die Grundlagen?"
+    "natur": "Wie erneuern sich die Grundlagen?",
+    "kapazitaet": "Welche Möglichkeiten stehen heute schon offen?"
   },
   "quellen": {
     "2022-06-18": "blog/2022-06-18 Selbstlosigkeit.md",
@@ -29,6 +31,12 @@
     "2025-12-22": "blog/2025-12-22 Grundversorgung als Befreiung.md",
     "2026-02-08": "blog/2026-02-08 Eudaimonium Housing First.md",
     "2026-02-22": "blog/2026-02-22 Die Ökonomie des Eudaimoniums.md",
-    "2026-09-02": "blog/2026-09-02 Bevor der Baum Dividenden zahlt.md"
+    "2026-09-02": "blog/2026-09-02 Bevor der Baum Dividenden zahlt.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
+    "2022-04-13": "blog/2022-04-13 Dividenden.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Ein Teil der Erträge gemeinsamer Grundlagen soll als „Dividende“ die Grundversorgung tragen. Je weniger Aufmerksamkeit die Existenzsicherung bindet, desto mehr Raum bleibt für eigene Anliegen."
   }
 }
