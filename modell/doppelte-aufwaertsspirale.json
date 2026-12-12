@@ -1,0 +1,27 @@
+{
+  "id": "doppelte-aufwaertsspirale",
+  "stand": "2026-12-12",
+  "begriff": "Doppelte Aufwärtsspirale",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Das größere Ganze gestaltet Bedingungen, unter denen seine Teile ihre Aufgaben gut erfüllen können. Durch ihr Zusammenspiel gewinnt das Ganze die Fähigkeit, diese Bedingungen weiter zu verbessern."
+  },
+  "deutung": {
+    "quellen": [
+      "loesung",
+      "baum"
+    ],
+    "these": "Beide Richtungen an einer konkreten Veränderung zeigen. Was ermöglichen die Teile gemeinsam, und was wird dadurch für die Teile möglich?",
+    "grenze": "Wenn Kontrolle und Umgehung sich gegenseitig verstärken, lernen beide Seiten. Die wachsende Bindung an den Konflikt kann ihren Spielraum dennoch verkleinern."
+  },
+  "verweise": {
+    "fraktal": "Auf welchen Ebenen kehrt diese Beziehung wieder?",
+    "passung": "Wie tragen sich die Beteiligten?",
+    "infrastruktur": "Was kann das Ganze bereitstellen?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons.",
+    "loesung": "blog/2026-08-31 Wenn die beste Lösung den eigenen Job abschafft.md",
+    "baum": "blog/2026-09-18 Der Baum kennt seine Größe.md"
+  }
+}

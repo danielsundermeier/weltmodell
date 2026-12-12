@@ -4,27 +4,41 @@
   "begriff": "Kapazität",
   "position": {
     "quelle": "gespraech",
-    "kern": "Im Spiel des Lebens ist die Richtung, jeden Zyklus mit mehr Kapazität zu beginnen."
+    "kern": "Kapazität umfasst die tatsächlich verfügbaren Möglichkeiten in allen Lebensbereichen. Aus der Passung der Holons können dem Ganzen Fähigkeiten erwachsen, die keines für sich besitzt.",
+    "richtung": "Jeden Zyklus mit mehr Kapazität beginnen."
   },
   "deutung": {
-    "quellen": ["spiel", "evolution", "maschine", "baum", "erbe", "umgebung"],
-    "these": "Potenzial beschreibt, was unter günstigen Bedingungen möglich wäre. Kapazität beschreibt, was jetzt tatsächlich verfügbar ist. Eine Erfahrung kann den nächsten Durchlauf verändern, wenn man ein Signal früher erkennt, auf ein Werkzeug zurückgreifen oder selbst eine Entscheidung treffen kann.",
-    "pruefung": "Wenn eine ähnliche Situation wiederkehrt, was können die Beteiligten jetzt aus eigener Kraft oder mit gemeinsam verfügbarer Infrastruktur tun?",
-    "grenze": "Das ist eine Richtung über wiederkehrende Situationen hinweg. Ein anstrengender Versuch kann vorübergehend Kraft kosten. Auch die Freiheit, eine Möglichkeit ungenutzt zu lassen, zählt."
+    "quellen": [
+      "spiel",
+      "evolution",
+      "maschine",
+      "baum",
+      "erbe",
+      "umgebung",
+      "freiheit"
+    ],
+    "these": "Potenzial beschreibt, was unter günstigen Bedingungen möglich wäre. Kapazität zeigt sich auch darin, dass Nähe, Ruhe, Spiel oder Trauer Platz haben. Eine Begegnung hat eigenen Wert, selbst wenn aus ihr nie etwas Weiteres entsteht.",
+    "pruefung": "Was ist für die Beteiligten und zwischen ihnen möglich geworden? Was hat dabei anderswo weniger Platz?",
+    "grenze": "Das Mehr über Zyklen hinweg lässt sich nicht auf eine gemeinsame Leistungsskala bringen. Eine freie Möglichkeit muss sich durch keine spätere Wirkung rechtfertigen."
   },
-  "offen": ["Wessen Kapazität wächst, wenn eine Erleichterung für eine Person bei einer anderen dauerhaft Arbeit bindet?"],
+  "offen": [
+    "Wessen Kapazität wächst, wenn eine Erleichterung für eine Person bei einer anderen dauerhaft Arbeit bindet?"
+  ],
   "verweise": {
     "wahrnehmung": "Früheres Erkennen kann den nächsten Durchlauf verändern.",
     "infrastruktur": "Was bleibt verfügbar, wenn der Architekt weiterzieht?",
-    "global-lokal": "Welche Erfahrung erleichtert anderen den nächsten Versuch?"
+    "global-lokal": "Welche Erfahrung erleichtert anderen den nächsten Versuch?",
+    "passung": "Was wird durch die Beziehung möglich?",
+    "doppelte-aufwaertsspirale": "Wie entwickeln sich Teile und Ganzes wechselseitig?"
   },
   "quellen": {
-    "gespraech": "Daniel, Gespräch zum Spiel des Lebens und zum Beginn jedes Zyklus, 12. Dezember 2026.",
+    "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons. Einschließlich des vorangegangenen Gesprächs über Zyklen.",
     "spiel": "blog/2024-12-27 Balance und Rhythmen.md",
     "evolution": "blog/2025-03-06 Evolution.md",
     "maschine": "blog/2026-09-03 Die Kapazitätsmaschine.md",
     "baum": "blog/2026-09-08 Baum statt Fundament.md",
     "erbe": "blog/2026-10-07 Was der naechste Zyklus erbt.md",
-    "umgebung": "blog/2026-10-14 Eine gute Umgebung macht sich entbehrlich.md"
+    "umgebung": "blog/2026-10-14 Eine gute Umgebung macht sich entbehrlich.md",
+    "freiheit": "blog/2026-09-27 Wenn Energie nicht sofort wieder arbeiten muss.md"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "id": "fraktal",
+  "stand": "2026-12-12",
+  "begriff": "Fraktaler Aufbau",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel vermutet, dass wenige Muster auf allen Ebenen wiederkehren. Ein Holon ist ein Ganzes und kann zugleich Teil eines weiteren Ganzen sein. An diesen Mustern möchte er Leben, Organisationen und Systeme ausrichten."
+  },
+  "deutung": {
+    "quellen": [
+      "sprache",
+      "regel"
+    ],
+    "these": "Die Vermutung macht Vergleiche zwischen Ebenen möglich. In jeder Ebene bestimmen, wer wahrnimmt, wer handelt und bei wem die Folgen ankommen.",
+    "grenze": "Ähnlichkeit belegt weder mathematische Selbstähnlichkeit noch identische Ursachen. Menschen können die Aufgabe eines Ganzen ablehnen."
+  },
+  "verweise": {
+    "doppelte-aufwaertsspirale": "Ein wiederkehrendes Beziehungsmuster",
+    "schoenheit": "Wie erkennen wir ein mögliches Muster?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons.",
+    "sprache": "blog/2026-01-26 Sprache des Universums.md",
+    "regel": "blog/2026-04-19 Eudaimonica – Regel 6.md"
+  }
+}

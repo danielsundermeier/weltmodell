@@ -1,0 +1,27 @@
+{
+  "id": "schoenheit",
+  "stand": "2026-12-12",
+  "begriff": "Schönheit",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel beschreibt Schönheit als einen Zugang zum Erkennen wiederkehrender Muster."
+  },
+  "deutung": {
+    "quellen": [
+      "rang",
+      "spiel"
+    ],
+    "these": "Schönheit kann die Aufmerksamkeit auf ein gelungenes Verhältnis lenken. Dabei lässt sich auch entdecken, welche Unterschiede das Zusammenspiel erst ermöglichen.",
+    "grenze": "Der Eindruck kann täuschen. Wer erlebt die Anordnung anders, und was bleibt von außen unsichtbar?"
+  },
+  "verweise": {
+    "passung": "Was scheint hier zusammenzupassen?",
+    "wahrnehmung": "Welchen Hinweis nehme ich wahr?",
+    "fraktal": "Wo erscheint dieselbe Beziehung erneut?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, 12. Dezember 2026, Korrektur zur Kapazität und zum Zusammenspiel der Holons.",
+    "rang": "blog/2026-11-18 Schönheit ist keine Rangposition.md",
+    "spiel": "blog/2026-12-08 Vielleicht ist das schwierige Problem das falsche Spiel.md"
+  }
+}
