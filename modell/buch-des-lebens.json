@@ -9,7 +9,7 @@
       "beziehungen",
       "2025-03-27"
     ],
-    "these": "Ein persönliches Buch bewahrt, wie jemand mit einem Problem umgeht, bevor der Ausgang feststeht. Auch verworfene Erklärungen und später unwirksame Lösungen helfen, ähnliche Situationen wiederzuerkennen. Die Elefantenfabel in den Beziehungsnotizen gibt einen Prüfstein für das Modell. Zwei widersprüchliche Beschreibungen können verschiedene Ausschnitte desselben Gegenstands treffen. Vor dem Zusammenführen die jeweilige Beobachtungsposition erhalten.",
+    "these": "Ein persönliches Buch bewahrt, wie jemand mit einem Problem umgeht, bevor der Ausgang feststeht. Auch verworfene Erklärungen und später unwirksame Lösungen helfen, ähnliche Situationen wiederzuerkennen. Die Elefantenfabel in den Beziehungsnotizen gibt einen Prüfstein für das Modell. Zwei widersprüchliche Beschreibungen können verschiedene Ausschnitte desselben Gegenstands treffen. Vor dem Zusammenführen die jeweilige Beobachtungsposition erhalten. Ähnlichkeit ist eine Suchhypothese. Wer nur erfolgreiche Personen findet, übersieht vergleichbare Menschen, bei denen derselbe Versuch scheiterte. Ein fehlender Bericht lässt den Ausgang offen.",
     "grenze": "Die Person entscheidet, was sie aufzeichnet, vergisst und zu welchem Zweck sie etwas teilt. Zugang zu Hilfe darf keine Offenlegung voraussetzen."
   },
   "offen": [
@@ -23,17 +23,18 @@
     "lernen": "Wo verändert Erzählen das Verständnis?",
     "fraktal": "Welche Regel übersteht den Perspektivwechsel?",
     "holon": "Wessen Erfahrung wird auf dieser Ebene festgehalten?",
-    "kapazitaet": "Welche Handlung wird durch einen Eintrag möglich?"
+    "kapazitaet": "Welche Handlung wird durch einen Eintrag möglich?",
+    "rechenzentrum": "Wo kann die begleitende KI arbeiten?"
   },
   "quellen": {
     "verlauf": "blog/2026-09-05 Das Buch, das seinen Ausgang nicht kennt.md",
     "souveraenitaet": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md",
-    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell. Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene.",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell. Daniel, 12. Dezember 2026, Präzisierung zu Grundversorgung und Büchern auf jeder Ebene. Daniel, 12. Dezember 2026, Zyklus und globale Suche nach vergleichbaren Erfahrungen.",
     "beziehungen": "knowledge/leben/beziehungen.md#Perpektive",
     "2025-03-27": "blog/2025-03-27 Blinder Fleck.md"
   },
   "position": {
     "quelle": "gespraech",
-    "kern": "Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar. Jede Ebene führt ein eigenes Buch des Lebens, vom Menschen über Unternehmen, Städte und Regionen bis zur Menschheit. Für Daniel baut jeder dokumentierte Satz ein Stück Kapazität auf."
+    "kern": "Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar. Jede Ebene führt ein eigenes Buch des Lebens, vom Menschen über Unternehmen, Städte und Regionen bis zur Menschheit. Für Daniel baut jeder dokumentierte Satz ein Stück Kapazität auf. Eine persönliche KI soll im Gespräch durch den Alltag begleiten, Erfahrungen automatisch dokumentieren und freigegebene Erfahrungen gezielt auffindbar machen. Beim Muskelaufbau zählt, wer vor dem Versuch in einer ähnlichen Lage war wie ich heute. Auch erfolglose Wege sollen anderen zugutekommen."
   }
 }

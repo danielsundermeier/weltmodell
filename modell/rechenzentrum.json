@@ -16,11 +16,17 @@
   ],
   "verweise": {
     "global-lokal": "Varianten unter lokalen Bedingungen prüfen",
-    "signal": "Welche Menschen oder Folgen fehlen in der Simulation?"
+    "signal": "Welche Menschen oder Folgen fehlen in der Simulation?",
+    "buch-des-lebens": "Welche Erfahrungen gibt der Einzelne zur Suche frei?"
   },
   "quellen": {
     "energie": "blog/2026-02-12 Energieüberfluss.md",
     "stadt": "d15r/resources/markdown/eudaimonica/multiplayer.md#Rechenzentrum",
-    "standort": "Daniel, Gespräch zu den Buchideen vom 12. Dezember 2026. Vorschlag eines Rechenzentrums im Zentrum jeder kleinen Stadt."
+    "standort": "Daniel, Gespräch zu den Buchideen vom 12. Dezember 2026. Vorschlag eines Rechenzentrums im Zentrum jeder kleinen Stadt.",
+    "gespraech": "Daniel, 12. Dezember 2026, Zyklus und globale Suche nach vergleichbaren Erfahrungen."
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel sieht das Rechenzentrum jeder Stadt als Infrastruktur für die persönliche KI, die Menschen im Alltag begleitet und ihre Bücher des Lebens führt."
   }
 }
