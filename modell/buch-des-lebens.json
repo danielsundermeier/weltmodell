@@ -5,9 +5,11 @@
   "deutung": {
     "quellen": [
       "verlauf",
-      "souveraenitaet"
+      "souveraenitaet",
+      "beziehungen",
+      "2025-03-27"
     ],
-    "these": "Ein persönliches Buch bewahrt, wie jemand mit einem Problem umgeht, bevor der Ausgang feststeht. Auch verworfene Erklärungen und später unwirksame Lösungen helfen, ähnliche Situationen wiederzuerkennen.",
+    "these": "Ein persönliches Buch bewahrt, wie jemand mit einem Problem umgeht, bevor der Ausgang feststeht. Auch verworfene Erklärungen und später unwirksame Lösungen helfen, ähnliche Situationen wiederzuerkennen. Die Elefantenfabel in den Beziehungsnotizen gibt einen Prüfstein für das Modell. Zwei widersprüchliche Beschreibungen können verschiedene Ausschnitte desselben Gegenstands treffen. Vor dem Zusammenführen die jeweilige Beobachtungsposition erhalten.",
     "grenze": "Die Person entscheidet, was sie aufzeichnet, vergisst und zu welchem Zweck sie etwas teilt. Zugang zu Hilfe darf keine Offenlegung voraussetzen."
   },
   "offen": [
@@ -17,10 +19,18 @@
     "global-lokal": "Vom freiwillig geteilten Versuch zum übertragbaren Muster",
     "wahrnehmung": "Erkennen, welche Erfahrung zur jetzigen Situation passt",
     "creator": "Wie begegnet mir meine Geschichte wieder?",
-    "lernen": "Wo verändert Erzählen das Verständnis?"
+    "lernen": "Wo verändert Erzählen das Verständnis?",
+    "fraktal": "Welche Regel übersteht den Perspektivwechsel?"
   },
   "quellen": {
     "verlauf": "blog/2026-09-05 Das Buch, das seinen Ausgang nicht kennt.md",
-    "souveraenitaet": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md"
+    "souveraenitaet": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell.",
+    "beziehungen": "knowledge/leben/beziehungen.md#Perpektive",
+    "2025-03-27": "blog/2025-03-27 Blinder Fleck.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Jeder trägt für Daniel einen Teil der Wahrheit. Wahrnehmen, experimentieren, lernen und Erfahrungen austauschen hält das gemeinsame Weltmodell veränderbar."
   }
 }

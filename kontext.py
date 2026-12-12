@@ -38,7 +38,7 @@ def check(files, books, local):
             require(ref in sources, f"{key}: {ref}")
         if local:
             for ref in sources.values():
-                if ref.startswith(("blog/", "d15r/")):
+                if ref.startswith(("blog/", "d15r/", "knowledge/")):
                     source(ref)
     for book, app in books.items():
         require(app["modell"] and set(app["modell"]) <= files.keys(), book)

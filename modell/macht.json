@@ -8,9 +8,11 @@
       "2026-09-30",
       "2026-10-12",
       "2026-10-28",
-      "2026-11-02"
+      "2026-11-02",
+      "multiplayer",
+      "2026-01-19"
     ],
-    "these": "Wenn ein erfolgreiches Angebot immer mehr Aufgaben bündelt, wird sein Ersatz schwieriger. Lernfähige Einrichtungen brauchen Widerspruch, die Möglichkeit einer Abspaltung und einen Weg, ihre Aufgaben abzugeben.",
+    "these": "Wenn ein erfolgreiches Angebot immer mehr Aufgaben bündelt, wird sein Ersatz schwieriger. Lernfähige Einrichtungen brauchen Widerspruch, die Möglichkeit einer Abspaltung und einen Weg, ihre Aufgaben abzugeben. In Multiplayer lernt jemand bereits beim Besuch einer anderen Stadt etwas über die eigenen Bedürfnisse. Vielfalt hilft beim Entdecken einer Präferenz, bevor jemand über einen Umzug entscheidet.",
     "grenze": "Auch dezentrale Angebote können dieselbe unersetzliche Grundlage voraussetzen. Die Anzahl der Anbieter täuscht dann über Abhängigkeit hinweg."
   },
   "offen": [
@@ -20,13 +22,21 @@
     "freiheit": "Kosten des Ausstiegs",
     "buch-des-lebens": "Kontrolle der eigenen Daten",
     "holon": "Wann ist eine Grenze sinnvoll?",
-    "gestaltung": "Wem gehört die Lösung?"
+    "gestaltung": "Wem gehört die Lösung?",
+    "global-lokal": "Was lässt sich beim Besuch einer anderen Stadt lernen?"
   },
   "quellen": {
     "2026-01-20": "blog/2026-01-20 Feudalismus 2.md",
     "2026-09-30": "blog/2026-09-30 Keine Einheit darf alternativlos werden.md",
     "2026-10-12": "blog/2026-10-12 Macht braucht offene Ausgaenge.md",
     "2026-10-28": "blog/2026-10-28 Ein Exit ins Gemeingut.md",
-    "2026-11-02": "blog/2026-11-02 Ein gutes System bewahrt seine Veraenderbarkeit.md"
+    "2026-11-02": "blog/2026-11-02 Ein gutes System bewahrt seine Veraenderbarkeit.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell.",
+    "multiplayer": "d15r/resources/markdown/eudaimonica/multiplayer.md#Identität",
+    "2026-01-19": "blog/2026-01-19 Goldene Gans.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Viele kleine Städte mit eigener Identität erlauben Selbstorganisation. Wo Bedürfnisse auseinandergehen, können Menschen mit den Füßen abstimmen."
   }
 }

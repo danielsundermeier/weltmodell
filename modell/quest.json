@@ -8,9 +8,11 @@
       "2024-05-12",
       "2026-03-15",
       "2026-08-18",
-      "2026-11-01"
+      "2026-11-01",
+      "flow",
+      "2025-04-13"
     ],
-    "these": "Der Impuls auszuweichen kann auf etwas Wichtiges hinweisen. Der frühere Vorsatz, gerade das Gemiedene zu tun, bekommt mit der Erfahrung von Überforderung eine Grenze.",
+    "these": "Der Impuls auszuweichen kann auf etwas Wichtiges hinweisen. Der frühere Vorsatz, gerade das Gemiedene zu tun, bekommt mit der Erfahrung von Überforderung eine Grenze. Im abgelegten Flow-Auszug langweilt sich ein Tennisspieler, während der andere nervös wird. Dieselbe Partie kann beide an der jeweils anderen Seite des Flow-Bereichs vorbeiführen.",
     "grenze": "Wiederholung allein belegt keine innere Blockade. Auch ein unpassender Auftrag, Trauer oder Erschöpfung können Aufmerksamkeit verlangen."
   },
   "offen": [
@@ -19,13 +21,21 @@
   "verweise": {
     "signal": "Was meldet sich?",
     "sicherheit": "Welche Annäherung ist tragbar?",
-    "evolution": "Wie kann ich meine Vermutung prüfen?"
+    "evolution": "Wie kann ich meine Vermutung prüfen?",
+    "passung": "Für wen passt die Herausforderung?"
   },
   "quellen": {
     "2023-12-02": "blog/2023-12-02 Endloser Kreislauf.md",
     "2024-05-12": "blog/2024-05-12 Übernommen.md",
     "2026-03-15": "blog/2026-03-15 Eudaimonica – Regel 1.md",
     "2026-08-18": "blog/2026-08-18 Der Schatz hinter dem Drachen.md",
-    "2026-11-01": "blog/2026-11-01 Nicht jede Wiederholung ist Schattenarbeit.md"
+    "2026-11-01": "blog/2026-11-01 Nicht jede Wiederholung ist Schattenarbeit.md",
+    "gespraech": "Daniel, 12. Dezember 2026, Antworten auf fünf Fragen zum Weltmodell.",
+    "flow": "knowledge/leben/flow.md#Langeweile, Angst und Flow",
+    "2025-04-13": "blog/2025-04-13 Puzzleteile.md"
+  },
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Daniel folgt seiner Neugier und stellt sich seinen Ängsten. Am Rand der Komfortzone kann Flow entstehen. Welche Quest ansteht, zeigt sich im Leben selbst. Freie Kapazität begründet keine Pflicht zur Entwicklung."
   }
 }

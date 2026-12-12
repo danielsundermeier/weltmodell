@@ -40,7 +40,7 @@ python3 kontext.py --quellen
 
 Der Einzelabruf lädt nur den gewünschten Baustein und die Buchzuordnung.
 Der Buchabruf liefert die Arbeitsgrundlage für das jeweilige Kapitel.
-Die Prüfung mit `--quellen` benötigt die lokalen Nachbarn `../blog` und
+Die Prüfung mit `--quellen` benötigt die lokalen Nachbarn `../blog`, `../knowledge` und
 `../d15r`. Sie prüft Pfade und Überschriften. Ob ein Schluss inhaltlich
 trägt, ist eine eigene Frage.
 
@@ -67,19 +67,13 @@ möglichen Denkweg. Die Zuordnung sagt nichts über den Fertigstellungsgrad.
 - `python3 kontext.py --buch play` bleibt auf die konkrete Busprobe beschränkt.
 - `python3 kontext.py passung` zeigt auch die zugehörigen Lesepfade.
 
-## Drei Spannungen, die offenbleiben
+## Ein Versuch für drei Bücher
 
-1. **Was muss sich lohnen?** Der Kirschbaum von 2022 lädt dazu ein, sogar
-   Reste als Nahrung zu sehen. Die freie Energie von 2026 darf ungenutzt
-   bleiben. Wann kippt die Freude an Kreisläufen in eine Pflicht zur
-   Verwertung? [Natur](modell/natur.json) · [Kapazität](modell/kapazitaet.json)
-2. **Was kann wegfallen?** Automatisierung kann Zeit für Begegnungen
-   freigeben. Manchmal ist das gemeinsame Erledigen selbst die Begegnung.
-   [Gestaltung](modell/gestaltung.json) · [Beziehung](modell/beziehung.json)
-3. **Wer kann gehen?** Die Gruppe kann ohne ihren Gründer auskommen und
-   Mitglieder trotzdem abhängig machen. Was kostet es die Einzelnen, einen
-   anderen Weg zu wählen? [Infrastruktur](modell/infrastruktur.json) ·
-   [Macht](modell/macht.json)
+Meine Lesart des Tennisbeispiels aus der älteren Flow-Lektüre verbindet fünf Antworten Daniels.
+
+- **Play.** Der eine langweilt sich, der andere ist nervös. Was wäre für jeden eine passende [Quest](modell/quest.json)?
+- **Multiplayer.** Beide probieren aus, wie lange sie den Ball gemeinsam im Spiel halten können. Ob sie Punkte zählen oder einfach spielen wollen, entscheiden sie [selbst](modell/gestaltung.json). Danach beschreiben beide die Partie [aus ihrer Sicht](modell/buch-des-lebens.json).
+- **Worldbuilding.** Angenommen, auch [unterschiedliche Städte](modell/macht.json) helfen Menschen durch Ausprobieren herauszufinden, was zu ihnen passt. Dann müsste ein Besuch etwas über das eigene Leben zeigen können. Bleiben die entscheidenden Unterschiede Besuchern verschlossen, trägt der [Vergleich](modell/fraktal.json) an dieser Stelle nicht.
 
 Die Bausteine mit `deutung` halten Lesarten der Texte fest. Nur vorhandene
 `position`-Felder geben ausdrückliche Aussagen aus dem Gespräch wieder.
