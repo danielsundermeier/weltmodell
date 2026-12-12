@@ -49,3 +49,5 @@ Ein neues Medium referenziert IDs und verwaltet seine eigene Darstellung.
 Bei einer Korrektur lässt sich über `verwendet_in` prüfen, welche Buchproben
 neu gelesen werden sollten. Git erhält ältere Stände. Hinweise zur Pflege
 stehen in [AGENTS.md](AGENTS.md).
+
+[Werkübersicht und Themen über alle drei Kategorien](eudaimonica/werke.md)

@@ -1,0 +1,24 @@
+{
+  "id": "buch-des-lebens",
+  "stand": "2026-12-12",
+  "begriff": "Acht Milliarden Bücher des Lebens",
+  "deutung": {
+    "quellen": [
+      "verlauf",
+      "souveraenitaet"
+    ],
+    "these": "Ein persönliches Buch bewahrt, wie jemand mit einem Problem umgeht, bevor der Ausgang feststeht. Auch verworfene Erklärungen und später unwirksame Lösungen helfen, ähnliche Situationen wiederzuerkennen.",
+    "grenze": "Die Person entscheidet, was sie aufzeichnet, vergisst und zu welchem Zweck sie etwas teilt. Zugang zu Hilfe darf keine Offenlegung voraussetzen."
+  },
+  "offen": [
+    "Was lässt sich über einen Versuch teilen, ohne die Lebensgeschichte preiszugeben?"
+  ],
+  "verweise": {
+    "global-lokal": "Vom freiwillig geteilten Versuch zum übertragbaren Muster",
+    "wahrnehmung": "Erkennen, welche Erfahrung zur jetzigen Situation passt"
+  },
+  "quellen": {
+    "verlauf": "blog/2026-09-05 Das Buch, das seinen Ausgang nicht kennt.md",
+    "souveraenitaet": "blog/2026-11-30 Acht Milliarden Bücher des Lebens.md"
+  }
+}

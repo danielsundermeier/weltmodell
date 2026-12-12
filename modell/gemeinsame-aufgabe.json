@@ -1,0 +1,24 @@
+{
+  "id": "gemeinsame-aufgabe",
+  "stand": "2026-12-12",
+  "begriff": "Das Weltmodell als moralisches Äquivalent zum Krieg",
+  "deutung": {
+    "quellen": [
+      "essay",
+      "buch"
+    ],
+    "these": "Der Essay erwägt, ob die gemeinsame Arbeit am Verstehen der Welt Menschen ohne äußeren Feind verbinden könnte. Menschen teilen Erfahrungen als Lernende, Gleichgestellte und Mentoren. Der Buchabschnitt greift denselben Gedankengang auf.",
+    "grenze": "Die Übertragung ist eine Hoffnung. Ein einziges verbindliches Erklärungsmodell könnte gerade den Widerspruch verdrängen, von dem Lernen lebt."
+  },
+  "offen": [
+    "Wie kann eine Gruppe eine widerlegte eigene Erklärung als gemeinsamen Erfolg erleben?"
+  ],
+  "verweise": {
+    "global-lokal": "Wie aus vielen Versuchen gemeinsames Wissen entsteht",
+    "buch-des-lebens": "Freiwillige Beteiligung bewahren"
+  },
+  "quellen": {
+    "essay": "blog/2026-02-03 Ein moralisches Äquivalent zum Krieg.md",
+    "buch": "d15r/resources/markdown/eudaimonica/worldbuilding.md#Weltmodell"
+  }
+}

@@ -15,7 +15,7 @@
   },
   "worldbuilding": {
     "kapitel": "Weltmodell",
-    "modell": ["wahrnehmung", "signal"],
+    "modell": ["wahrnehmung", "signal", "global-lokal"],
     "annahme": "Eine andere Stadt kann relevante Unterschiede erkennen, wenn sie den Anlass und die Grenzen eines lokalen Versuchs kennt.",
     "gegenprobe": "Zwei Städte erhalten denselben Bericht und übersehen beide eine lokale Bedingung. Welche Rückfrage an Betroffene hätte den Fehler sichtbar gemacht?",
     "redaktion": "Die im Buch offene Übertragbarkeit zwischen Ebenen durchspielen. Verkehrsnetze teilen Erfahrungen über Menschen und Institutionen. Ein gemeinsames planetarisches Bewusstsein wird dafür nicht vorausgesetzt."

@@ -1,0 +1,26 @@
+{
+  "id": "rechenzentrum",
+  "stand": "2026-12-12",
+  "begriff": "Rechenzentrum als städtische Infrastruktur",
+  "deutung": {
+    "quellen": [
+      "energie",
+      "stadt",
+      "standort"
+    ],
+    "these": "Im Stadtentwurf soll überschüssige Energie für lokale Forschung und Simulationen nutzbar werden. Multiplayer erwägt auch die Nutzung von Abwärme. Daniel schlägt im Gespräch eine Lage im Stadtzentrum vor.",
+    "grenze": "Das Manuskript nennt ausdrücklich das Eudaimonium im Zentrum. Ob sich die Rechenaufgabe besser vor Ort oder regional lösen lässt, bleibt offen."
+  },
+  "offen": [
+    "Welche Aufgaben profitieren von räumlicher Nähe, und wer bestimmt, wofür die Stadt rechnet?"
+  ],
+  "verweise": {
+    "global-lokal": "Varianten unter lokalen Bedingungen prüfen",
+    "signal": "Welche Menschen oder Folgen fehlen in der Simulation?"
+  },
+  "quellen": {
+    "energie": "blog/2026-02-12 Energieüberfluss.md",
+    "stadt": "d15r/resources/markdown/eudaimonica/multiplayer.md#Rechenzentrum",
+    "standort": "Daniel, Gespräch zu den Buchideen vom 12. Dezember 2026. Vorschlag eines Rechenzentrums im Zentrum jeder kleinen Stadt."
+  }
+}
