@@ -1,0 +1,35 @@
+{
+  "id": "infrastruktur",
+  "stand": "2026-12-12",
+  "begriff": "Infrastruktur für das gute Leben",
+  "position": {
+    "quelle": "gespraech",
+    "leitfrage": "Wie können wir ein gutes Leben führen?",
+    "kern": "Daniel möchte als Architekt Infrastruktur für das gute Leben bereitstellen."
+  },
+  "deutung": {
+    "quellen": ["boden", "puzzle", "wandern", "spiegel", "wege", "evolution"],
+    "these": "Der Eudaimonia-Architekt lebt eine Weile mit den Menschen, deren Alltag er verbessern will. Er beobachtet, was ihnen im Weg steht, und erprobt mit ihnen eine Veränderung. Was sich bewährt, soll auch dann noch helfen, wenn er weiterzieht.",
+    "beispiel": "Ein kurzer Weg zur Arbeit kann gleichzeitig Bewegung, Begegnung und Zeit zum Nachdenken ermöglichen. Die Menschen entscheiden selbst, wie sie ihn nutzen.",
+    "pruefung": "Was können die Beteiligten jetzt auch an einem schlechten Tag selbst tun, das vorher von zusätzlicher Kraft oder meiner Anwesenheit abhing?",
+    "grenze": "Selbstständigkeit kann auf dauerhaft gemeinsam gepflegten Einrichtungen beruhen. Wer sie betreibt und welche Lasten dabei entstehen, gehört zur Prüfung."
+  },
+  "offen": [
+    "Woran merken die Beteiligten, dass eine gut gemeinte Erleichterung sie auf die Lebensvorstellung des Architekten festlegt?"
+  ],
+  "verweise": {
+    "wahrnehmung": "Welches Hindernis erleben die Menschen selbst?",
+    "buch-des-lebens": "Wie bleibt Erfahrung für den nächsten Versuch nutzbar?",
+    "global-lokal": "Welche Bedingungen muss der nächste Ort selbst prüfen?",
+    "rechenzentrum": "Wann trägt eine gemeinsame Einrichtung zur lokalen Handlungsfähigkeit bei?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, Gespräch zur Leitfrage und eigenen Rolle am 12. Dezember 2026.",
+    "boden": "blog/2024-06-24 Eudaimonia Architekt.md",
+    "puzzle": "blog/2025-04-13 Puzzleteile.md",
+    "wandern": "blog/2026-08-05 Der wandernde Eudaimonia-Architekt.md",
+    "spiegel": "blog/2026-08-28 Stipendiat Nummer eins.md",
+    "wege": "blog/2026-09-01 Das Leben braucht keinen Ersatz.md",
+    "evolution": "blog/2026-10-16 Evolution statt Utopia.md"
+  }
+}

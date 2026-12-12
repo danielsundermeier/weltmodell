@@ -1,5 +1,9 @@
 # Weltmodell
 
+**Wie können wir ein gutes Leben führen?**
+
+Daniel möchte dazu [Infrastruktur für das gute Leben](modell/infrastruktur.json) bereitstellen.
+
 Was ist jetzt wichtig, und was könnte meinen Blick darauf verstellen?
 
 [Wahrnehmung](modell/wahrnehmung.json) hält Daniels Antwort und ihre Herkunft fest.
