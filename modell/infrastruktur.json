@@ -5,7 +5,8 @@
   "position": {
     "quelle": "gespraech",
     "leitfrage": "Wie können wir ein gutes Leben führen?",
-    "kern": "Daniel möchte als Architekt Infrastruktur für das gute Leben bereitstellen."
+    "kern": "Daniel möchte als Architekt Infrastruktur für das gute Leben bereitstellen.",
+    "erfolg": "Der Eudaimonia-Architekt ist dann erfolgreich, wenn er nicht mehr gebraucht wird."
   },
   "deutung": {
     "quellen": ["boden", "puzzle", "wandern", "spiegel", "wege", "evolution"],
@@ -18,6 +19,7 @@
     "Woran merken die Beteiligten, dass eine gut gemeinte Erleichterung sie auf die Lebensvorstellung des Architekten festlegt?"
   ],
   "verweise": {
+    "kapazitaet": "Was können die Beteiligten im nächsten Zyklus selbst tragen?",
     "wahrnehmung": "Welches Hindernis erleben die Menschen selbst?",
     "buch-des-lebens": "Wie bleibt Erfahrung für den nächsten Versuch nutzbar?",
     "global-lokal": "Welche Bedingungen muss der nächste Ort selbst prüfen?",

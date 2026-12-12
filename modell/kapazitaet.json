@@ -1,0 +1,30 @@
+{
+  "id": "kapazitaet",
+  "stand": "2026-12-12",
+  "begriff": "Kapazität",
+  "position": {
+    "quelle": "gespraech",
+    "kern": "Im Spiel des Lebens ist die Richtung, jeden Zyklus mit mehr Kapazität zu beginnen."
+  },
+  "deutung": {
+    "quellen": ["spiel", "evolution", "maschine", "baum", "erbe", "umgebung"],
+    "these": "Potenzial beschreibt, was unter günstigen Bedingungen möglich wäre. Kapazität beschreibt, was jetzt tatsächlich verfügbar ist. Eine Erfahrung kann den nächsten Durchlauf verändern, wenn man ein Signal früher erkennt, auf ein Werkzeug zurückgreifen oder selbst eine Entscheidung treffen kann.",
+    "pruefung": "Wenn eine ähnliche Situation wiederkehrt, was können die Beteiligten jetzt aus eigener Kraft oder mit gemeinsam verfügbarer Infrastruktur tun?",
+    "grenze": "Das ist eine Richtung über wiederkehrende Situationen hinweg. Ein anstrengender Versuch kann vorübergehend Kraft kosten. Auch die Freiheit, eine Möglichkeit ungenutzt zu lassen, zählt."
+  },
+  "offen": ["Wessen Kapazität wächst, wenn eine Erleichterung für eine Person bei einer anderen dauerhaft Arbeit bindet?"],
+  "verweise": {
+    "wahrnehmung": "Früheres Erkennen kann den nächsten Durchlauf verändern.",
+    "infrastruktur": "Was bleibt verfügbar, wenn der Architekt weiterzieht?",
+    "global-lokal": "Welche Erfahrung erleichtert anderen den nächsten Versuch?"
+  },
+  "quellen": {
+    "gespraech": "Daniel, Gespräch zum Spiel des Lebens und zum Beginn jedes Zyklus, 12. Dezember 2026.",
+    "spiel": "blog/2024-12-27 Balance und Rhythmen.md",
+    "evolution": "blog/2025-03-06 Evolution.md",
+    "maschine": "blog/2026-09-03 Die Kapazitätsmaschine.md",
+    "baum": "blog/2026-09-08 Baum statt Fundament.md",
+    "erbe": "blog/2026-10-07 Was der naechste Zyklus erbt.md",
+    "umgebung": "blog/2026-10-14 Eine gute Umgebung macht sich entbehrlich.md"
+  }
+}
